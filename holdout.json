@@ -1,0 +1,966 @@
+{
+  "split": "holdout",
+  "available": 36,
+  "evaluated": 30,
+  "patches": [
+    {
+      "patch": "band-seed1214613-20260730-000946-008.tifxyz",
+      "local": "a0fd24ed834baef2baf5.npz",
+      "center": [
+        28,
+        26
+      ],
+      "footprint_radius": 113.35224132740788,
+      "shape": "disk",
+      "hidden": 13,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 1.9763722070484149,
+          "normal_rmse": 1.9726079261618708
+        },
+        "vc3d_objective": {
+          "rmse": 0.37024846432463976,
+          "normal_rmse": 0.35956686494439327
+        },
+        "plate": {
+          "rmse": 0.3919089120382678,
+          "normal_rmse": 0.39145180320818196
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 26,
+        "cost": 0.0003789688357751184
+      }
+    },
+    {
+      "patch": "band-seed6372408-20260729-195801-568.tifxyz",
+      "local": "5fc8cdcba5224e5043b5.npz",
+      "center": [
+        11,
+        25
+      ],
+      "footprint_radius": 131.99180359119896,
+      "shape": "slit",
+      "hidden": 11,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 0.9051053493462308,
+          "normal_rmse": 0.9021706369139413
+        },
+        "vc3d_objective": {
+          "rmse": 0.8841185845465357,
+          "normal_rmse": 0.8535944180367702
+        },
+        "plate": {
+          "rmse": 0.32471244207295286,
+          "normal_rmse": 0.32187243215966027
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 22,
+        "cost": 0.004408864609787596
+      }
+    },
+    {
+      "patch": "band-seed7934659-20260729-155911-836.tifxyz",
+      "local": "bc077990724f5658dc7d.npz",
+      "center": [
+        15,
+        15
+      ],
+      "footprint_radius": 141.43998789063625,
+      "shape": "wide_disk",
+      "hidden": 29,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 1.8483884893467442,
+          "normal_rmse": 1.8449897018966523
+        },
+        "vc3d_objective": {
+          "rmse": 2.251805704717239,
+          "normal_rmse": 2.2325029264442686
+        },
+        "plate": {
+          "rmse": 1.386026474995062,
+          "normal_rmse": 1.3840770434169156
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 18,
+        "cost": 0.0018505992073937522
+      }
+    },
+    {
+      "patch": "band-seed12012639-20260729-221940-898.tifxyz",
+      "local": "fb1a67be1d78fd48d5e1.npz",
+      "center": [
+        12,
+        14
+      ],
+      "footprint_radius": 112.77213740985174,
+      "shape": "disk",
+      "hidden": 13,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 2.613818744165204,
+          "normal_rmse": 2.607486968851133
+        },
+        "vc3d_objective": {
+          "rmse": 0.47194909425501463,
+          "normal_rmse": 0.4661533715401704
+        },
+        "plate": {
+          "rmse": 0.5982695953406528,
+          "normal_rmse": 0.5917179205878453
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 16,
+        "cost": 0.0010325406991380948
+      }
+    },
+    {
+      "patch": "band-seed7684712-20260729-170328-356.tifxyz",
+      "local": "1c162a46f6414e0048a0.npz",
+      "center": [
+        50,
+        30
+      ],
+      "footprint_radius": 134.0679128874573,
+      "shape": "slit",
+      "hidden": 11,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 0.49113410794584533,
+          "normal_rmse": 0.49098996631415764
+        },
+        "vc3d_objective": {
+          "rmse": 0.2129599826428799,
+          "normal_rmse": 0.21189209276757595
+        },
+        "plate": {
+          "rmse": 0.20739015057688642,
+          "normal_rmse": 0.20717620977642312
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 13,
+        "cost": 4.0653182805329385e-05
+      }
+    },
+    {
+      "patch": "band-seed7368225-20260729-192436-872.tifxyz",
+      "local": "e5f28da31e00ad46ddd5.npz",
+      "center": [
+        16,
+        31
+      ],
+      "footprint_radius": 141.09294869880796,
+      "shape": "wide_disk",
+      "hidden": 29,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 1.772739358844179,
+          "normal_rmse": 1.7644994655952284
+        },
+        "vc3d_objective": {
+          "rmse": 0.9922040956211858,
+          "normal_rmse": 0.984325668408826
+        },
+        "plate": {
+          "rmse": 1.563743442162019,
+          "normal_rmse": 1.5578912025410652
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 17,
+        "cost": 0.0006317343493130101
+      }
+    },
+    {
+      "patch": "band-seed18996029-20260729-231407-764.tifxyz",
+      "local": "39aab4ea0fa4cad9de1e.npz",
+      "center": [
+        47,
+        37
+      ],
+      "footprint_radius": 111.52575070201833,
+      "shape": "disk",
+      "hidden": 13,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 4.044064493958818,
+          "normal_rmse": 3.9843640813003973
+        },
+        "vc3d_objective": {
+          "rmse": 1.70180636966764,
+          "normal_rmse": 1.6896374383134192
+        },
+        "plate": {
+          "rmse": 0.9494596628294365,
+          "normal_rmse": 0.7204698349748118
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 21,
+        "cost": 0.0180558557043965
+      }
+    },
+    {
+      "patch": "band-seed7040388-20260729-180243-965.tifxyz",
+      "local": "e74ef3d5caaee6d757da.npz",
+      "center": [
+        19,
+        16
+      ],
+      "footprint_radius": 133.95703512999413,
+      "shape": "slit",
+      "hidden": 11,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 0.6222760183119105,
+          "normal_rmse": 0.6216256352529806
+        },
+        "vc3d_objective": {
+          "rmse": 0.2637948120274706,
+          "normal_rmse": 0.24440378269618246
+        },
+        "plate": {
+          "rmse": 0.23705036658979767,
+          "normal_rmse": 0.23643180648623388
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 26,
+        "cost": 0.00019414321851667668
+      }
+    },
+    {
+      "patch": "auto_grown_20260420115231366_region_001",
+      "local": "635882f8ded6305f85e0.npz",
+      "center": [
+        15,
+        18
+      ],
+      "footprint_radius": 141.50057868641207,
+      "shape": "wide_disk",
+      "hidden": 29,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 8.163348197002556,
+          "normal_rmse": 8.032170142878366
+        },
+        "vc3d_objective": {
+          "rmse": 1.5631746175029044,
+          "normal_rmse": 1.4867009802679527
+        },
+        "plate": {
+          "rmse": 1.7127805706402408,
+          "normal_rmse": 1.6773983812682225
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 27,
+        "cost": 0.005153722070440092
+      }
+    },
+    {
+      "patch": "band-seed2861763-20260729-172807-121.tifxyz",
+      "local": "7f80aa8edb8d9923fd25.npz",
+      "center": [
+        17,
+        33
+      ],
+      "footprint_radius": 113.31331279692472,
+      "shape": "disk",
+      "hidden": 13,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 1.0419217334608029,
+          "normal_rmse": 1.0406834156657467
+        },
+        "vc3d_objective": {
+          "rmse": 0.42597386662603454,
+          "normal_rmse": 0.42371856324063845
+        },
+        "plate": {
+          "rmse": 0.40063758959877493,
+          "normal_rmse": 0.39619606154593684
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 22,
+        "cost": 0.0005489894500127053
+      }
+    },
+    {
+      "patch": "band-seed11489664-20260729-231859-481.tifxyz",
+      "local": "83b8b573071b512ff5d9.npz",
+      "center": [
+        46,
+        39
+      ],
+      "footprint_radius": 134.3502885372441,
+      "shape": "slit",
+      "hidden": 11,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 0.6071310546502917,
+          "normal_rmse": 0.606259129037377
+        },
+        "vc3d_objective": {
+          "rmse": 0.431250715653902,
+          "normal_rmse": 0.39694961311052734
+        },
+        "plate": {
+          "rmse": 0.39202138335000364,
+          "normal_rmse": 0.3915290230129789
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 13,
+        "cost": 0.0008320051751373519
+      }
+    },
+    {
+      "patch": "band-seed6353950-20260729-214257-146.tifxyz",
+      "local": "a15f76c5b8adec25b830.npz",
+      "center": [
+        13,
+        14
+      ],
+      "footprint_radius": 141.90227921505672,
+      "shape": "wide_disk",
+      "hidden": 29,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 7.039663248624399,
+          "normal_rmse": 6.9259715356519855
+        },
+        "vc3d_objective": {
+          "rmse": 1.5833252904262929,
+          "normal_rmse": 1.5579168017178642
+        },
+        "plate": {
+          "rmse": 2.7576553651177402,
+          "normal_rmse": 2.7294679698550928
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 26,
+        "cost": 0.01169499696052811
+      }
+    },
+    {
+      "patch": "band-seed4235305-20260729-164648-427.tifxyz",
+      "local": "59f3d320bc691a497809.npz",
+      "center": [
+        17,
+        26
+      ],
+      "footprint_radius": 112.79856690277855,
+      "shape": "disk",
+      "hidden": 13,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 2.710825722240495,
+          "normal_rmse": 2.6987582502083978
+        },
+        "vc3d_objective": {
+          "rmse": 0.4622980512793627,
+          "normal_rmse": 0.45372675447952726
+        },
+        "plate": {
+          "rmse": 0.5251162940966597,
+          "normal_rmse": 0.521575028688179
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 15,
+        "cost": 0.002375680407377593
+      }
+    },
+    {
+      "patch": "band-seed6644106-20260729-214321-251.tifxyz",
+      "local": "a21760d75e7a33082ec1.npz",
+      "center": [
+        15,
+        17
+      ],
+      "footprint_radius": 134.65857973670623,
+      "shape": "slit",
+      "hidden": 11,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 0.6116991901599831,
+          "normal_rmse": 0.6111745946714595
+        },
+        "vc3d_objective": {
+          "rmse": 0.7126068332596799,
+          "normal_rmse": 0.7094156331098174
+        },
+        "plate": {
+          "rmse": 0.28252844323751325,
+          "normal_rmse": 0.279646876125435
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 25,
+        "cost": 0.0004075614726840006
+      }
+    },
+    {
+      "patch": "band-seed638975-20260729-161212-131.tifxyz",
+      "local": "339346aaf55711af5fb9.npz",
+      "center": [
+        19,
+        24
+      ],
+      "footprint_radius": 141.2035496924741,
+      "shape": "wide_disk",
+      "hidden": 29,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 2.5089408548082015,
+          "normal_rmse": 2.505343307987228
+        },
+        "vc3d_objective": {
+          "rmse": 2.3110228974568825,
+          "normal_rmse": 2.299733891803908
+        },
+        "plate": {
+          "rmse": 1.3331431799953153,
+          "normal_rmse": 1.226079813138255
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 29,
+        "cost": 0.007185654598778855
+      }
+    },
+    {
+      "patch": "band-seed14035416-20260729-231236-510.tifxyz",
+      "local": "211766f4611c22791c4a.npz",
+      "center": [
+        47,
+        37
+      ],
+      "footprint_radius": 113.11103543874107,
+      "shape": "disk",
+      "hidden": 13,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 0.6165356584560715,
+          "normal_rmse": 0.6160943642135045
+        },
+        "vc3d_objective": {
+          "rmse": 0.5648294404430972,
+          "normal_rmse": 0.5643456396260189
+        },
+        "plate": {
+          "rmse": 0.27949409468812253,
+          "normal_rmse": 0.2793000930247731
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 24,
+        "cost": 0.00010943844028281954
+      }
+    },
+    {
+      "patch": "band-seed3637882-20260729-183448-495.tifxyz",
+      "local": "270d0a70cbade269b72f.npz",
+      "center": [
+        26,
+        50
+      ],
+      "footprint_radius": 134.5509979215293,
+      "shape": "slit",
+      "hidden": 11,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 1.4310585029437084,
+          "normal_rmse": 1.4299197525760377
+        },
+        "vc3d_objective": {
+          "rmse": 0.26154719309162333,
+          "normal_rmse": 0.24899777195393982
+        },
+        "plate": {
+          "rmse": 0.3409835960391649,
+          "normal_rmse": 0.33986632225988234
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 16,
+        "cost": 0.0004436130184788734
+      }
+    },
+    {
+      "patch": "band-seed1460215-20260729-173953-926.tifxyz",
+      "local": "f6a17a37be107e7a1e74.npz",
+      "center": [
+        56,
+        13
+      ],
+      "footprint_radius": 141.06458095377053,
+      "shape": "wide_disk",
+      "hidden": 29,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 2.6889108849896655,
+          "normal_rmse": 2.683966621379603
+        },
+        "vc3d_objective": {
+          "rmse": 0.6627499582935583,
+          "normal_rmse": 0.6571059417783116
+        },
+        "plate": {
+          "rmse": 0.6657134456771368,
+          "normal_rmse": 0.663996975281308
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 40,
+        "cost": 0.000772465049043837
+      }
+    },
+    {
+      "patch": "band-seed1565728-20260729-191440-088.tifxyz",
+      "local": "98a4e94cb9c4ee30f8c3.npz",
+      "center": [
+        11,
+        9
+      ],
+      "footprint_radius": 114.49823296554605,
+      "shape": "disk",
+      "hidden": 13,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 3.2075754404849937,
+          "normal_rmse": 3.185579766370837
+        },
+        "vc3d_objective": {
+          "rmse": 1.1597492166432712,
+          "normal_rmse": 1.1533257344110197
+        },
+        "plate": {
+          "rmse": 0.8034777387468257,
+          "normal_rmse": 0.7006328009023224
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 27,
+        "cost": 0.007984395947124046
+      }
+    },
+    {
+      "patch": "band-seed15955379-20260729-182517-853.tifxyz",
+      "local": "c1c576fe86f24de7113c.npz",
+      "center": [
+        20,
+        18
+      ],
+      "footprint_radius": 134.42688949834684,
+      "shape": "slit",
+      "hidden": 11,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 1.055211167254999,
+          "normal_rmse": 1.053419947068782
+        },
+        "vc3d_objective": {
+          "rmse": 0.4737393345581155,
+          "normal_rmse": 0.4718315935241878
+        },
+        "plate": {
+          "rmse": 0.2248749978955572,
+          "normal_rmse": 0.21962117908653034
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 16,
+        "cost": 0.0004998918481915725
+      }
+    },
+    {
+      "patch": "band-seed1545673-20260729-204949-628.tifxyz",
+      "local": "adb36a427ec9b66134e9.npz",
+      "center": [
+        21,
+        20
+      ],
+      "footprint_radius": 141.43819754192944,
+      "shape": "wide_disk",
+      "hidden": 29,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 3.072565901320418,
+          "normal_rmse": 3.0650990741639403
+        },
+        "vc3d_objective": {
+          "rmse": 0.7777025237927747,
+          "normal_rmse": 0.7757186483546006
+        },
+        "plate": {
+          "rmse": 0.7598941140110047,
+          "normal_rmse": 0.7582856180114883
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 23,
+        "cost": 0.0002843488216617958
+      }
+    },
+    {
+      "patch": "band-seed2905033-20260729-170718-145.tifxyz",
+      "local": "bb1036b52384b393a414.npz",
+      "center": [
+        15,
+        36
+      ],
+      "footprint_radius": 113.22945970826655,
+      "shape": "disk",
+      "hidden": 13,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 1.1617769827609212,
+          "normal_rmse": 1.1586126941781334
+        },
+        "vc3d_objective": {
+          "rmse": 0.4172937113437961,
+          "normal_rmse": 0.4106581757425618
+        },
+        "plate": {
+          "rmse": 0.5217734397243116,
+          "normal_rmse": 0.5195168470312393
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 27,
+        "cost": 0.0007840665459983929
+      }
+    },
+    {
+      "patch": "band-seed814859-20260729-224710-780.tifxyz",
+      "local": "8eccefdea08be2820579.npz",
+      "center": [
+        23,
+        16
+      ],
+      "footprint_radius": 133.71147396683233,
+      "shape": "slit",
+      "hidden": 11,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 1.3719825587671939,
+          "normal_rmse": 1.3707120936734687
+        },
+        "vc3d_objective": {
+          "rmse": 0.4700195755993156,
+          "normal_rmse": 0.466694366193427
+        },
+        "plate": {
+          "rmse": 0.6335851849622236,
+          "normal_rmse": 0.6330491021610454
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 27,
+        "cost": 0.001385846296852746
+      }
+    },
+    {
+      "patch": "band-seed6023475-20260729-161320-688.tifxyz",
+      "local": "ea4a8122f9a28749f11c.npz",
+      "center": [
+        24,
+        15
+      ],
+      "footprint_radius": 141.55778459017526,
+      "shape": "wide_disk",
+      "hidden": 29,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 1.7473895281119756,
+          "normal_rmse": 1.7441977095980064
+        },
+        "vc3d_objective": {
+          "rmse": 2.6042207140813565,
+          "normal_rmse": 2.5963585707389987
+        },
+        "plate": {
+          "rmse": 1.9742696851451789,
+          "normal_rmse": 1.9677054475159652
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 26,
+        "cost": 0.0006067714961749302
+      }
+    },
+    {
+      "patch": "band-seed6046704-20260729-172816-626.tifxyz",
+      "local": "616e46f35433211af48f.npz",
+      "center": [
+        19,
+        24
+      ],
+      "footprint_radius": 112.90453300073258,
+      "shape": "disk",
+      "hidden": 13,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 2.8099298065305556,
+          "normal_rmse": 2.79838618873075
+        },
+        "vc3d_objective": {
+          "rmse": 0.9923492820976663,
+          "normal_rmse": 0.9832204264448348
+        },
+        "plate": {
+          "rmse": 0.8171374771270798,
+          "normal_rmse": 0.8132307844554987
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 19,
+        "cost": 0.002045533569633111
+      }
+    },
+    {
+      "patch": "band-seed15594645-20260729-161400-388.tifxyz",
+      "local": "260b795898043e4c8078.npz",
+      "center": [
+        11,
+        13
+      ],
+      "footprint_radius": 133.81189274728067,
+      "shape": "slit",
+      "hidden": 11,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 0.7874506357735934,
+          "normal_rmse": 0.7856882377778525
+        },
+        "vc3d_objective": {
+          "rmse": 0.693923417948621,
+          "normal_rmse": 0.6871566228541772
+        },
+        "plate": {
+          "rmse": 0.4384195679306855,
+          "normal_rmse": 0.4373302699076025
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 15,
+        "cost": 0.0004236132031043225
+      }
+    },
+    {
+      "patch": "band-seed788901-20260729-163147-737.tifxyz",
+      "local": "efecbebc4e36f2fbaba3.npz",
+      "center": [
+        10,
+        11
+      ],
+      "footprint_radius": 140.28737069482324,
+      "shape": "wide_disk",
+      "hidden": 29,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 1.4212106675011087,
+          "normal_rmse": 1.411488312389666
+        },
+        "vc3d_objective": {
+          "rmse": 2.8646868462332384,
+          "normal_rmse": 2.837895484262177
+        },
+        "plate": {
+          "rmse": 1.641804746799131,
+          "normal_rmse": 1.6347808932150776
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 25,
+        "cost": 0.002721397633676302
+      }
+    },
+    {
+      "patch": "band-seed19016366-20260730-004239-201.tifxyz",
+      "local": "4490627aab9a00ccaaaa.npz",
+      "center": [
+        17,
+        19
+      ],
+      "footprint_radius": 114.18781590039592,
+      "shape": "disk",
+      "hidden": 13,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 1.2462635357428056,
+          "normal_rmse": 1.2454370197690454
+        },
+        "vc3d_objective": {
+          "rmse": 1.0045756864583333,
+          "normal_rmse": 1.002541487207823
+        },
+        "plate": {
+          "rmse": 0.46623176444956577,
+          "normal_rmse": 0.4659166119150735
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 26,
+        "cost": 0.0003870197682876124
+      }
+    },
+    {
+      "patch": "band-seed3717302-20260730-002639-151.tifxyz",
+      "local": "3dc2dace768c480cc44f.npz",
+      "center": [
+        11,
+        41
+      ],
+      "footprint_radius": 135.2369084006875,
+      "shape": "slit",
+      "hidden": 11,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 1.808017206285281,
+          "normal_rmse": 1.8067944065302952
+        },
+        "vc3d_objective": {
+          "rmse": 0.5472879338437885,
+          "normal_rmse": 0.5282037636481505
+        },
+        "plate": {
+          "rmse": 0.6515115135718079,
+          "normal_rmse": 0.6503551282823414
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 22,
+        "cost": 0.001199570282584614
+      }
+    },
+    {
+      "patch": "band-seed1072692-20260729-162658-004.tifxyz",
+      "local": "0614e08a46d51e613c7e.npz",
+      "center": [
+        14,
+        32
+      ],
+      "footprint_radius": 141.26373468587235,
+      "shape": "wide_disk",
+      "hidden": 29,
+      "split": "holdout",
+      "results": {
+        "harmonic": {
+          "rmse": 0.7600160071468497,
+          "normal_rmse": 0.758832708323735
+        },
+        "vc3d_objective": {
+          "rmse": 1.2743082981362395,
+          "normal_rmse": 1.272149530391639
+        },
+        "plate": {
+          "rmse": 1.2233508944557128,
+          "normal_rmse": 1.221643047359269
+        }
+      },
+      "reference_solver": {
+        "status": 2,
+        "nfev": 35,
+        "cost": 0.00019093371120612417
+      }
+    }
+  ],
+  "hidden_vertices": 530,
+  "summary": {
+    "rmse": {
+      "mean_per_patch": {
+        "harmonic": 2.07144410846614,
+        "vc3d_objective": 0.9802507504190819,
+        "plate": 0.8168322044621612
+      },
+      "wins_over_reference": 19,
+      "reference_minus_plate_mean": 0.1634185459569209,
+      "paired_95pct_interval": [
+        -0.004916761264317108,
+        0.3294984632124156
+      ]
+    },
+    "normal_rmse": {
+      "mean_per_patch": {
+        "harmonic": 2.0574441218376855,
+        "vc3d_objective": 0.9675480852671237,
+        "plate": 0.797940417573155
+      },
+      "wins_over_reference": 19,
+      "reference_minus_plate_mean": 0.16960766769396854,
+      "paired_95pct_interval": [
+        0.0012182990455112234,
+        0.339102667481563
+      ]
+    }
+  }
+}

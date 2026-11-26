@@ -1,0 +1,12 @@
+__pycache__/
+public-samples/
+ct-cache/
+*.tif
+*.tifxyz/
+*.npz
+*.raw
+ct-inspection.*
+InpaintSurface.upstream.cpp
+include/vc/
+native-input.txt
+native-output.txt

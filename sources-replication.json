@@ -1,0 +1,2091 @@
+{
+  "dataset": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/",
+  "sampling_order": "sha256(pherc-screen-01/ + patch name)",
+  "upstream_revision": "659e2fadb836d44063ed831d85517154ec852f11",
+  "listed": 89237,
+  "examined": 132,
+  "first": 160,
+  "records": [
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed17675372-20260729-164008-685.tifxyz/",
+      "patch": "band-seed17675372-20260729-164008-685.tifxyz",
+      "local": "338b5c2752e0b569cbff.npz",
+      "sha256": {
+        "x.tif": "2c0f43c4a7c03b2ac7447cba5e5928e73101262868f885519f7663760413a3d5",
+        "y.tif": "f1ec213dac4612ff25c8af78c4c2d3ccb50f47e3d533286dd2597067c2e15ce5",
+        "z.tif": "5ba63b0057e6672ee9810c94dd44916fee1eadf62f33c190857128f768f0eec0",
+        "meta.json": "c233f1cac882a61cedc46ebc8bf1e38ca6199ec4072841dea7fc96381988cff2"
+      },
+      "dimensions": [
+        44,
+        46
+      ],
+      "valid_points": 1102,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed4007338-20260730-000059-774.tifxyz/",
+      "patch": "band-seed4007338-20260730-000059-774.tifxyz",
+      "local": "93d4a693b7e8a017fcd8.npz",
+      "sha256": {
+        "x.tif": "615a4f11430a88a82f321c1e7112333498af5f4527bd7df7447fce0853febc2f",
+        "y.tif": "c93a4abe7ce5144de5bf3650c7f2fd7c7e7f28e27e48002dede3236abfe67df5",
+        "z.tif": "60217b71777bf91f7dd359c1db9455e866b141e75195e014466bab1b67c9f80c",
+        "meta.json": "4219884793e19e7d8bc95f5e45c493ca6456c651ccb45f6373a35b3f9e8569b2"
+      },
+      "dimensions": [
+        105,
+        103
+      ],
+      "valid_points": 4118,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed19491930-20260729-172727-682.tifxyz/",
+      "patch": "band-seed19491930-20260729-172727-682.tifxyz",
+      "local": "0548de9a330fb022c513.npz",
+      "sha256": {
+        "x.tif": "7aa598a4951efce7233d42a2770de056cf9c454d83cbdfa7482bbe1c73d431f7",
+        "y.tif": "6b4dce6ff51c1bffcef15f81eec332a79b40e8639e16966c936d9851130c4613",
+        "z.tif": "9ed3cb06f33b6f9d4973dc3fd4d9a6c4892848d7a126c469bbfa84a7129a266a",
+        "meta.json": "8b0ce3c0cc1d18c87a1b2cafa0c42166763bfd55bba738ea23a284dcb81876e9"
+      },
+      "dimensions": [
+        33,
+        46
+      ],
+      "valid_points": 762,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed8338093-20260729-163522-156.tifxyz/",
+      "patch": "band-seed8338093-20260729-163522-156.tifxyz",
+      "local": "aa5bb6fb84ca6dd5439a.npz",
+      "sha256": {
+        "x.tif": "f4578e7184227b459f886a986a747ff608ec04a9286db100dbf4f2a0310d786c",
+        "y.tif": "f663a87994ab81bc1bbb88ce53b1387d4e53dc8a7638fcad9743b50469788f95",
+        "z.tif": "69c7e649121989e006fda940c3c6a59acbcd23f40a74b00794e81e80e3421f26",
+        "meta.json": "a94c4df012b4641f1e2325719f9af4d471d89fcd49732d1435ee2d75f0bece93"
+      },
+      "dimensions": [
+        23,
+        33
+      ],
+      "valid_points": 370,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed2943657-20260729-201028-431.tifxyz/",
+      "patch": "band-seed2943657-20260729-201028-431.tifxyz",
+      "local": "25e4ff53024f3fcd648c.npz",
+      "sha256": {
+        "x.tif": "d1a64a5a573e6272b068f643b9936b9850809be45c5683e93d81c3080b09e39b",
+        "y.tif": "bbe533fb3684ceee3e8481fb6830191769f423f8f7da864231f372abc394d0e8",
+        "z.tif": "29974f6b842eb0ce0e37455ecbd32a11494d995bed5c91b8f34ba63ad4e58f28",
+        "meta.json": "dc4ce3eec3b76109ccee074ab700b418be5bd79c5aa1a36671c658aef5e41b9b"
+      },
+      "dimensions": [
+        133,
+        103
+      ],
+      "valid_points": 5678,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed17954401-20260729-223422-849.tifxyz/",
+      "patch": "band-seed17954401-20260729-223422-849.tifxyz",
+      "local": "bcf30c537a35b336780d.npz",
+      "sha256": {
+        "x.tif": "6b6322f2dfc2747969256fb729ac45047eee2426ae462734ac1af2f4725f076f",
+        "y.tif": "327999752b8ec9742097f1b4ac70670e79e101457478b82a288dbb072221f2b5",
+        "z.tif": "f6e040d6102d77e24db3c9813810d11a047759d1e65e318739b51433c86a35de",
+        "meta.json": "4baefd7fd5f13520f7bbba60b77de70eeb2fb31e6077e043658fabc5439f0119"
+      },
+      "dimensions": [
+        72,
+        62
+      ],
+      "valid_points": 1941,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed1805027-20260729-165107-617.tifxyz/",
+      "patch": "band-seed1805027-20260729-165107-617.tifxyz",
+      "local": "e885bde349296c64a0c9.npz",
+      "sha256": {
+        "x.tif": "f7dd2affe93b71b7d337ef639ca7d7b01fdde977ba3d48e1e8fe5f14092771ee",
+        "y.tif": "5acfe4b480f1f3299d8635467451d15f4339c0e286671f1f930c50532128bb0b",
+        "z.tif": "a6cd109edbfb888ee20312fe1308fcde345cd8d4a573765b86c87e7c1bdb1ab4",
+        "meta.json": "9d25018d6bab5a88b77e17a1c65d3ac6d289098649f43b316703f69d6bffeba9"
+      },
+      "dimensions": [
+        32,
+        41
+      ],
+      "valid_points": 751,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed13787165-20260729-231750-678.tifxyz/",
+      "patch": "band-seed13787165-20260729-231750-678.tifxyz",
+      "local": "44586209fd54d22065f9.npz",
+      "sha256": {
+        "x.tif": "2b62799bcfd853573443122c21aab27e1dcf37a1378f043ce7b39231fcc7eaa2",
+        "y.tif": "2e533cd91556552871bd1b0f365ae61f87a54a420b6bd17e85eb38c3c6be30ad",
+        "z.tif": "654ab8e9d179a061e75481065f6f637cf8b6aea81cd82aaba17fe162566e8204",
+        "meta.json": "e62da61a536291903dfa4b9b4e3d3df4b718b8aedfb6fec0efb66a26477fa8e5"
+      },
+      "dimensions": [
+        29,
+        26
+      ],
+      "valid_points": 350,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed11723405-20260729-183341-060.tifxyz/",
+      "patch": "band-seed11723405-20260729-183341-060.tifxyz",
+      "local": "542a1d44c16beaeaf83d.npz",
+      "sha256": {
+        "x.tif": "8304db4f538adcdaeb4632b3490aa76d66494f293ea85f84606589cf1858bb68",
+        "y.tif": "15b130578be86e5a4da4e8196f86bbca574ce57067975e24b02d3c6baf70345f",
+        "z.tif": "e51c3b415f6e34c47d594b0c44e789f730c8fdd3ce85738560d145f0f8c5daac",
+        "meta.json": "ae5663607766fc67a0a48c3b980f59dbdade12e4a013aeca6c0d3a98a445751a"
+      },
+      "dimensions": [
+        33,
+        27
+      ],
+      "valid_points": 399,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed771101-20260729-165641-603.tifxyz/",
+      "patch": "band-seed771101-20260729-165641-603.tifxyz",
+      "local": "32311bd51f66cc32ccf9.npz",
+      "sha256": {
+        "x.tif": "c428c603962adc6f8ca9dee47549be6ab61756e539290fb153126ea92c4ded7d",
+        "y.tif": "ca0b61294f0cce1b87ea52175ac62059fb92c657244706940bfdd8897314868a",
+        "z.tif": "e837e81166bf89f04c578dbba5cd08fbc2e07f3e626f07a812d1ea0a723ae35d",
+        "meta.json": "b601ba7073842d2210b7c020b269983b709554c8bcc600fc814a064c6d36a53a"
+      },
+      "dimensions": [
+        57,
+        89
+      ],
+      "valid_points": 2505,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed14507972-20260729-191746-473.tifxyz/",
+      "patch": "band-seed14507972-20260729-191746-473.tifxyz",
+      "local": "df1021df0be6372b0915.npz",
+      "sha256": {
+        "x.tif": "29e6d8d8ba73c29252383d3473d77810677f52aab7cf432c327d6085c8da8e3b",
+        "y.tif": "99c736a1f682def2a6bf36901e5e0fb0461c6872db1c5c4d97a36f3de0f2f402",
+        "z.tif": "bcf2097d25696c8cbbc2b2b2bc87636a3a717d4f762fbeedb7f1dca15e1b9552",
+        "meta.json": "833b16b678c4c7ecd0250ef77a23d836517065604dfb3a5f2d26ed0196f9b7de"
+      },
+      "dimensions": [
+        49,
+        42
+      ],
+      "valid_points": 1157,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed10742293-20260729-231725-481.tifxyz/",
+      "patch": "band-seed10742293-20260729-231725-481.tifxyz",
+      "local": "2ada8421cce66904e46d.npz",
+      "sha256": {
+        "x.tif": "6433b392502a72517088dc9c32c235bc4db950733d9a76dbbcd6757ee1c10a90",
+        "y.tif": "9ccb45ad24f24b59e8e6f1ac879056f373ffc7b6ac2b8c2e3e2b6152467f8a03",
+        "z.tif": "377f364168bc0639431b084041e0372f88fc005f0adae18cddb15231e8840d52",
+        "meta.json": "7f80a8ce6907af7bac02018d3cdf78c503af31bcdae76689c8657da3661e9def"
+      },
+      "dimensions": [
+        74,
+        58
+      ],
+      "valid_points": 2193,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed4146338-20260729-234932-633.tifxyz/",
+      "patch": "band-seed4146338-20260729-234932-633.tifxyz",
+      "local": "9536a35313af012fc7fc.npz",
+      "sha256": {
+        "x.tif": "ac8153f18688b0556fff36a0bc506495171f73598bd3afca9c91e229c3627f40",
+        "y.tif": "236139b69a59bfd8561a26dd9c6d11b17a0c6f1188d7191a8eea5f29f08ba4a5",
+        "z.tif": "331a7feaf8a1afcc2e33946e07afaecc869ee11b174f260fa44e3e03de476cf2",
+        "meta.json": "f50d56914c97cc954c50a6481513aab49f660140543cd69d30b14c94663a76cd"
+      },
+      "dimensions": [
+        75,
+        72
+      ],
+      "valid_points": 2146,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed9123158-20260729-190408-268.tifxyz/",
+      "patch": "band-seed9123158-20260729-190408-268.tifxyz",
+      "local": "3c8368c08cd56f77ac3b.npz",
+      "sha256": {
+        "x.tif": "1fa68ec0dd7c00f308b8d2bf6e86b5dda7be5c5d262162ff785d2decb6b73669",
+        "y.tif": "050c3fda1d0dc356d9dffb81ce5e4acb3c89bc0cc2e2035485468a3ea511d47a",
+        "z.tif": "d8e432936e0e9ae4956a197c1d3f788fe03300749c72af178d427f3f8a9b9771",
+        "meta.json": "17fe97cebf1bb5d9bd5ee20f8f7aa6e0c7e51cff683902d6cdfd241ec43a6699"
+      },
+      "dimensions": [
+        98,
+        61
+      ],
+      "valid_points": 2556,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed3744157-20260729-162355-509.tifxyz/",
+      "patch": "band-seed3744157-20260729-162355-509.tifxyz",
+      "local": "2e66975d7d78e670727d.npz",
+      "sha256": {
+        "x.tif": "5a551ce24cb51a448f394228bd71f2a7fc35b727c6b7a03ce2441672edc011e7",
+        "y.tif": "41417ca77b9e77b35c6784cf1d8b2578022ea13f9084f58897e40891e600509f",
+        "z.tif": "53f0894106c4ff8dd55fe768772bf9c3f211f480e6b77669a4761ee7b55ffafa",
+        "meta.json": "9b0248f07c58924c5a22197812f72415da5c14263545663d17f4d68e1503c00f"
+      },
+      "dimensions": [
+        117,
+        115
+      ],
+      "valid_points": 4897,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed6654797-20260729-203156-765.tifxyz/",
+      "patch": "band-seed6654797-20260729-203156-765.tifxyz",
+      "local": "d2ab15dcbd9437d6fd9d.npz",
+      "sha256": {
+        "x.tif": "764d43fc204a6dfb8452c01c627c2a5a69eb10130e6ba500b974e3cf48af2e07",
+        "y.tif": "90ec4ddb5ff9896f6c7905fc71cd681d9141c5dfb9a0e3cfcc8e53b0e0de022d",
+        "z.tif": "f52f6d8e1a1cb32575007f3e15e5e9252f8ae6146fcef898d169d5ebe59bac94",
+        "meta.json": "177a0fc62e8083d42061627bb473bef4071ad34e7b56ddfae5d517843f9c1abe"
+      },
+      "dimensions": [
+        49,
+        45
+      ],
+      "valid_points": 1088,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed18557561-20260729-213859-159.tifxyz/",
+      "patch": "band-seed18557561-20260729-213859-159.tifxyz",
+      "local": "420acce6dae6f5de2940.npz",
+      "sha256": {
+        "x.tif": "cd4218952bf9605aa3292c0646814a56a5b28207975e962e38b7b5206ec7c97b",
+        "y.tif": "c9cefb54dbb4a8f92253d946f3d78fa08615f2c08263944b20af0aa0955a8ce7",
+        "z.tif": "4aebd035102548d2b458eaf15cd5f2f6b4afd434d075fc6798bb6ea3c0c231a0",
+        "meta.json": "85e92a95a126c788a402afb9934c5ce8a67343c9b9b1b2fe421ed26368bef5fd"
+      },
+      "dimensions": [
+        29,
+        26
+      ],
+      "valid_points": 361,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed11948920-20260729-182955-714.tifxyz/",
+      "patch": "band-seed11948920-20260729-182955-714.tifxyz",
+      "local": "bffd0d9fdff7da7a7bca.npz",
+      "sha256": {
+        "x.tif": "38678471e66e4ed4799675a4794048e0c0305e3ea4e8de053ef3ea21bccb08cd",
+        "y.tif": "0971ed5d99a6009d073912bc9b8ffb99300d455a0c8ddd655978e4428b18b9c0",
+        "z.tif": "d962e7e9e5d0560298d26faba697e11b74b7f0950ae009028528cb5e1a4645f4",
+        "meta.json": "c02471d9754e39e25185d32fb92b62dcf4085d0b20646839a49dd53a633d10db"
+      },
+      "dimensions": [
+        22,
+        38
+      ],
+      "valid_points": 395,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed3132915-20260729-165903-295.tifxyz/",
+      "patch": "band-seed3132915-20260729-165903-295.tifxyz",
+      "local": "495fdc7fcdb48f88853c.npz",
+      "sha256": {
+        "x.tif": "22e20c847fa682a3a070f8b2c86b29c40727e650541cf1a764656fa18fb087fc",
+        "y.tif": "1708534ec7189c92bc328dded1959036999d6ac389f61dddb92472fafaed5524",
+        "z.tif": "6970e4f1c305f6de0f94d64dbe5dc90f333421015504e9017f9a620d8e936933",
+        "meta.json": "88cba38e225d927b8c1af1fe68e079139a5c69a62bfc7a22bf3168c11ca234e5"
+      },
+      "dimensions": [
+        23,
+        35
+      ],
+      "valid_points": 402,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed2981782-20260729-174437-649.tifxyz/",
+      "patch": "band-seed2981782-20260729-174437-649.tifxyz",
+      "local": "21b1ec0110fbe215492e.npz",
+      "sha256": {
+        "x.tif": "b5c9946ce7ce06ad316b75be35a6bab53be1efe0439a2129b9deeecee7c59473",
+        "y.tif": "959c70a4822c57de9c29c409bb5fd45420eb64131405339430d7d43c77608c4c",
+        "z.tif": "29d3f68fe984bc68b38962fa2e7ab328e7cbd84564ace41a92e77aa330e8e78d",
+        "meta.json": "d1d7f2bd849b836518834579ff6e4caced7d3fd02fc8fbc2f49ba27d374e11a8"
+      },
+      "dimensions": [
+        82,
+        66
+      ],
+      "valid_points": 2189,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed2133788-20260729-182124-503.tifxyz/",
+      "patch": "band-seed2133788-20260729-182124-503.tifxyz",
+      "local": "1ef290a0353dae8a5593.npz",
+      "sha256": {
+        "x.tif": "a78ce238b6cdc7119fb669bd47e8e303113de47789a626e5d4a9ea1477459638",
+        "y.tif": "7eb6eea27c01ed9fda0db8ed0a1b682e6f07e1c20ba2c40423500c38debd55db",
+        "z.tif": "b88d03107a482a429512095e76d457a56b2c03786657e69f111379ce1d70e8dd",
+        "meta.json": "7a9f4e67ee3e2f8fa9f27a690f23ea2387038add7bc0decc027f555a902b7eb6"
+      },
+      "dimensions": [
+        133,
+        124
+      ],
+      "valid_points": 8432,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed11760291-20260729-161530-766.tifxyz/",
+      "patch": "band-seed11760291-20260729-161530-766.tifxyz",
+      "local": "0572ab9d9d261f26fae3.npz",
+      "sha256": {
+        "x.tif": "c96812c47b57ddd87272e9c7cdaa3511361eb98b09b3903939765efed1db9585",
+        "y.tif": "3fb718c51720c9226791b9c16826bd7b51ec62124332596eb49ae172b9fd105f",
+        "z.tif": "f12bd551cad8ca704aec63a16304f99487460b1d892e938e2d31a87d49a77c89",
+        "meta.json": "7ddaf450ccf4c02736cb66f558e08ec65cee02ba2cfc244c7a97e390a7009c7b"
+      },
+      "dimensions": [
+        42,
+        37
+      ],
+      "valid_points": 712,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed16620754-20260729-162901-729.tifxyz/",
+      "patch": "band-seed16620754-20260729-162901-729.tifxyz",
+      "local": "1668f3207c37e92ce26a.npz",
+      "sha256": {
+        "x.tif": "136d60614435e8be45ffc7fdf0162884879dad9e7c1eb72fe288d872d20acef3",
+        "y.tif": "cb999f220dd07b2eaefd0c66573f08c2bdade6ec22e503d993d0326768393f21",
+        "z.tif": "aa3caf9ac7f6423b1fc854d031ee9b9dd348281fc97ac24d7c39496ba08234f9",
+        "meta.json": "a1e248e70aa834c96afe85b3e9e7b4a4d85cd6cfbda1b10cc60c0a359dcc85cd"
+      },
+      "dimensions": [
+        82,
+        85
+      ],
+      "valid_points": 3073,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed10993467-20260729-163107-157.tifxyz/",
+      "patch": "band-seed10993467-20260729-163107-157.tifxyz",
+      "local": "1d8796cc154cf2dbaebb.npz",
+      "sha256": {
+        "x.tif": "a952886133be70be04fdba6c3d9b31007a4ead491fb21abd6c5a1a786de6f292",
+        "y.tif": "5e7162d779a8110871b650492e3a74d841b29318251a779f290890a0ac982113",
+        "z.tif": "509c9e3fbb5806908eecbdb0536cf6450179a99f98b772c76db975cc8b3c3e6d",
+        "meta.json": "d84a62b38f2e18d33b174aa3b71f8c1e2d64a20e12f279878465568afa18ce5b"
+      },
+      "dimensions": [
+        60,
+        29
+      ],
+      "valid_points": 886,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed590781-20260729-172510-151.tifxyz/",
+      "patch": "band-seed590781-20260729-172510-151.tifxyz",
+      "local": "e67b2e5027e3de8071aa.npz",
+      "sha256": {
+        "x.tif": "b7d321a835c6a859323069f27138197322474f2e03276653edb87477e4c0e478",
+        "y.tif": "7a07a8b288f1eccd81a395a1317bb35d8f3f59e1abdfbefce44cd17932cd87d0",
+        "z.tif": "d568d3f11b6bbcd27b19facddd6a319011a33f008680d2b0d647b462f5fb4cd2",
+        "meta.json": "b25b580f793402f19f09f8dc92bf24962d8527bc64a5d3064430a35ff7ff60ad"
+      },
+      "dimensions": [
+        47,
+        40
+      ],
+      "valid_points": 1061,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed3977092-20260729-185256-056.tifxyz/",
+      "patch": "band-seed3977092-20260729-185256-056.tifxyz",
+      "local": "cd7ac7486b88d1829089.npz",
+      "sha256": {
+        "x.tif": "cec4853bd18bbe95a3e5643ae897666e1920ad2147be3a082a51ee10179e7f33",
+        "y.tif": "847c7cc366c0510b1f655fda72f95ef8fe37e047b4773ced59089f520cf4cd77",
+        "z.tif": "4d245e9ddc68d8c87c2b598f1b87acf60e4f7803011d193f713875ea6f83efbb",
+        "meta.json": "c216c00768a22ce3ec296d703ecaa12c8268cab9d23e15ce1be025d760abdcfe"
+      },
+      "dimensions": [
+        91,
+        57
+      ],
+      "valid_points": 2457,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed7748396-20260729-161657-043.tifxyz/",
+      "patch": "band-seed7748396-20260729-161657-043.tifxyz",
+      "local": "8252bbe876c9e8e3ab9c.npz",
+      "sha256": {
+        "x.tif": "5980aa444339a7818a44b6d5f71a0061f705c0d42e15ef1ee8d8d75f74120a0b",
+        "y.tif": "c3881f8eaa034435a58f41e4eec01ddd984b90a927443c58f0590633f823f95d",
+        "z.tif": "dce63bb9bfb3f22481913c11705740421081a9e09b56863e638c3fb554c0821b",
+        "meta.json": "9adb8ff7237f5605e2d2c5470dbe4a28642ea73eadf516a39bf75da4c088569a"
+      },
+      "dimensions": [
+        48,
+        58
+      ],
+      "valid_points": 1127,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed6510031-20260729-162741-056.tifxyz/",
+      "patch": "band-seed6510031-20260729-162741-056.tifxyz",
+      "local": "312d81e9e75a1cf24253.npz",
+      "sha256": {
+        "x.tif": "c907e52d55b5159f7cd24b7e6fe170ef640e7ca5f2ec8fdc1ba55cf3e556ae65",
+        "y.tif": "30872644ee5e18260be99e95a5d4f4dfdf5d44bd61e812a9c8396ab19372e578",
+        "z.tif": "4fb134e4e72a204b8ac8c726a140c96d67e02008b5754a80737febab031068c6",
+        "meta.json": "0b693f00ecfa305982f28038e56b019dc8f8e0ba0410b7483678306593c16dcc"
+      },
+      "dimensions": [
+        21,
+        32
+      ],
+      "valid_points": 301,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed3133511-20260729-221913-691.tifxyz/",
+      "patch": "band-seed3133511-20260729-221913-691.tifxyz",
+      "local": "63e5b97a99862428c773.npz",
+      "sha256": {
+        "x.tif": "34974fbef3027189d2242e968e68dc6dbd6ea49efa7457134e19a0de97ebd495",
+        "y.tif": "5f70a8bb020e5b159873c5900ece9e817b4ffd0991f1030cdcdad8b829ab53d1",
+        "z.tif": "bf4b3bbdee2153d9c5eb5b23c800bb9a51a45dd76ca21bc668145633fa175319",
+        "meta.json": "ad4e2453f033ba657c06fbd94241760e08da5dd749c107ac6c3a9f04fc1d43f4"
+      },
+      "dimensions": [
+        97,
+        125
+      ],
+      "valid_points": 4102,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed7813558-20260729-180201-427.tifxyz/",
+      "patch": "band-seed7813558-20260729-180201-427.tifxyz",
+      "local": "b505ee59fd17c43de4ec.npz",
+      "sha256": {
+        "x.tif": "9b03a49bc34817b75dbf800350ec2e68a8c1dd42ac59cb91031b458db20dba2f",
+        "y.tif": "75ccc4c0d1d06b58b22d6c6eb8f8077e17b4ecd62c9503b2496e3946659d2aa2",
+        "z.tif": "7dde5ced6c5e7ceca8844f8b43d00ed999bdaded6331e90bf69d633966aec378",
+        "meta.json": "0890f5c606767baf304a50ed92bdb972b183b6bd1082339e06a4801b902393bb"
+      },
+      "dimensions": [
+        53,
+        97
+      ],
+      "valid_points": 2433,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed6756373-20260729-225223-424.tifxyz/",
+      "patch": "band-seed6756373-20260729-225223-424.tifxyz",
+      "local": "3f19ba74b6b5abe76eed.npz",
+      "sha256": {
+        "x.tif": "de835884713cd31c8ad43ff07794e945848f71eded07596850717c06b04b8c68",
+        "y.tif": "8ac18f5a7d21c8f1bf3035368325746ad8c8bb922bee84881298cbd6a69d3d03",
+        "z.tif": "79530244cf7157ce401b617ad8061aaf718c5dd3a83af8c51bd9ff5deddab5b3",
+        "meta.json": "e4356a51cbcd802196636bbc83d1a4c2f5131ff612500917412b02b4e60f3a12"
+      },
+      "dimensions": [
+        38,
+        34
+      ],
+      "valid_points": 620,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed12431121-20260729-235659-205.tifxyz/",
+      "patch": "band-seed12431121-20260729-235659-205.tifxyz",
+      "local": "1378ee30b0d687fac15f.npz",
+      "sha256": {
+        "x.tif": "de5567c560d9cdcc6b7bbb2530edb71cd47189462b9d97d0a156960945b0ca59",
+        "y.tif": "df602bbecd5caea8faaccb4dd0a164c0718453a3554cd03bfee7ccbd5f124093",
+        "z.tif": "3253c13fe3c1ebeb3e6f194ad9b8421cf4a765ee903687412af41a8e3c63da3b",
+        "meta.json": "121961dc6965f1011f8dc5a28ff29ea6d9a8a466d8528a9e71d5eb29c6830cc1"
+      },
+      "dimensions": [
+        26,
+        23
+      ],
+      "valid_points": 290,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed17494086-20260729-184040-958.tifxyz/",
+      "patch": "band-seed17494086-20260729-184040-958.tifxyz",
+      "local": "d209dfe74dfbb48613b1.npz",
+      "sha256": {
+        "x.tif": "5633a3d262cead30ec1f3bad67488ddf92290444bedd0b44ea14e9d3def4fa17",
+        "y.tif": "e8825154d8e68d1a651e1383cfd3f860fd3d197ceb7e2a38b9cdc3972e77b93d",
+        "z.tif": "86745a815187fc47023264146591f6ab8c8a8bce23460532b7912620d1892d5d",
+        "meta.json": "cf93405b66c09fc1b8283812e426b2ea3d9de07a05585f89533d24977a633379"
+      },
+      "dimensions": [
+        69,
+        79
+      ],
+      "valid_points": 2769,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed6126639-20260729-165959-334.tifxyz/",
+      "patch": "band-seed6126639-20260729-165959-334.tifxyz",
+      "local": "693093f49f5c8421efb9.npz",
+      "sha256": {
+        "x.tif": "5955422d3a01a57b995aa8b3d0bcbf66c91cb42021b7f02d84820d32eb4adc45",
+        "y.tif": "306cc938eb4b45c2b93c3563c83ca4ab156ce3a59c728c7420c8e875dfd62a4e",
+        "z.tif": "6fc7c343b4b3ca439a85f518c27c916a56de67fd39714b6f0f5a188ae18ad103",
+        "meta.json": "9e478b02e17a94c28caa199221b9a41f2247ca42e4a72b90e20fcbe7a4e75773"
+      },
+      "dimensions": [
+        25,
+        53
+      ],
+      "valid_points": 651,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed5314733-20260729-172205-141.tifxyz/",
+      "patch": "band-seed5314733-20260729-172205-141.tifxyz",
+      "local": "fa9eaf2d3b6a1262a54a.npz",
+      "sha256": {
+        "x.tif": "1d1ec9da8656a9363804671df6e1249bd37f13a1b1c22e92e18b9502e3f126fa",
+        "y.tif": "ebf67941e81bc426dc3b3fb2e0a39db27f7cafc0b120c63335ed13972cde1afe",
+        "z.tif": "194621f4a41bfda83c635be4e2a85faaed4c95863aad7ff4c98f5edf0ba9ee5a",
+        "meta.json": "8dbf984e3ec234c4343cb4f9919c995d10ae4f5c95e0dfb2efd886f3c3743fed"
+      },
+      "dimensions": [
+        27,
+        51
+      ],
+      "valid_points": 569,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed14035592-20260729-224542-208.tifxyz/",
+      "patch": "band-seed14035592-20260729-224542-208.tifxyz",
+      "local": "21166917b3db60cd8c7c.npz",
+      "sha256": {
+        "x.tif": "8abc91730ad23454f1d8dbe8b386de913ae9c9f5d88dc9c528574e069fb6d2a6",
+        "y.tif": "1df2852136572846f8eac1cc873da6d7ecaf17bbe16441e890988f091b5e42bd",
+        "z.tif": "a8aba67d61e36dcf6524d5b0bfac6bd7e68f28e9cbe7068f3fe4c69a23c80937",
+        "meta.json": "f3d0d2710f95a81d9e946eec9a284d423564cacb9b4e0cf07ffaae95f2c78fbc"
+      },
+      "dimensions": [
+        23,
+        40
+      ],
+      "valid_points": 420,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed12016099-20260729-224333-273.tifxyz/",
+      "patch": "band-seed12016099-20260729-224333-273.tifxyz",
+      "local": "6ebf15e65769d7a6733c.npz",
+      "sha256": {
+        "x.tif": "2caeb19bd6e6836d40838f1919bda642adef7e4f0ac3edf42f07c34f720c7833",
+        "y.tif": "1ab952abaa5251e6eecfe755ff041979f9d8b252ccd4b4e009fb61dbaae998e7",
+        "z.tif": "869e681b22780abf7115ec2bd237bf97bcfd439c5b547d5cd250d351f40b0643",
+        "meta.json": "7e78c6e5eab3f1fedd6f43567bcb8a99f263b963795192feb52f102cffe40598"
+      },
+      "dimensions": [
+        34,
+        22
+      ],
+      "valid_points": 345,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed11814946-20260729-161233-920.tifxyz/",
+      "patch": "band-seed11814946-20260729-161233-920.tifxyz",
+      "local": "42d650b74e81af3d5cfd.npz",
+      "sha256": {
+        "x.tif": "8c322e917d32fa358df4c91da6abcfbc76401258e741da17cf9498c88547d987",
+        "y.tif": "da82f1a15efd5fda14cf370ff281ebe79dda7d38c16d311dde2fef910c59c355",
+        "z.tif": "8cbece89852c3362b1939e677c674ffe370c053cd990fd459901e2c6ef661364",
+        "meta.json": "f906b2662bb271606d756977037a4607c9348ab7a3b6ad931a6561e5bf203f94"
+      },
+      "dimensions": [
+        23,
+        26
+      ],
+      "valid_points": 272,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed15492360-20260729-172241-419.tifxyz/",
+      "patch": "band-seed15492360-20260729-172241-419.tifxyz",
+      "local": "b66504f34e1bc937df2a.npz",
+      "sha256": {
+        "x.tif": "a8c2f67ebf7adc8723ff68d8ca004f67a45c5977b3e4b663b4293a8544ccfdb4",
+        "y.tif": "8ebf3508a7dc1394b6293f90288157ac2ce63bea34a6040054debe91c61de1b8",
+        "z.tif": "cc7a7b3bdf9b506a20724aac78f644dd3713efb40ac469dff489264f427ec973",
+        "meta.json": "4df3b17f86851bbc9757af5af65d8b5eb408f933246223111ad3002c6b282d24"
+      },
+      "dimensions": [
+        48,
+        39
+      ],
+      "valid_points": 964,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed13344730-20260730-000514-640.tifxyz/",
+      "patch": "band-seed13344730-20260730-000514-640.tifxyz",
+      "local": "b40d3c88d4a010adb406.npz",
+      "sha256": {
+        "x.tif": "2813051336c5a525d5d45fd0c37e2601beba01c8b5ab4db1f9d9766995774586",
+        "y.tif": "b11f003d6f5b06f5b09b2358bed78b7a36d70c7ba99d4bf412125d852d5add1b",
+        "z.tif": "4358be8ae6a63b739c9ab5d64dc087ca23aa10bbf6b7ddc503299db27cdeb873",
+        "meta.json": "f22cd870787f91bed5960376b54d41999bddf8b7c9877a920b53535020326aaf"
+      },
+      "dimensions": [
+        32,
+        41
+      ],
+      "valid_points": 643,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed6990735-20260729-170649-122.tifxyz/",
+      "patch": "band-seed6990735-20260729-170649-122.tifxyz",
+      "local": "ee49a4f46d17844bbd0c.npz",
+      "sha256": {
+        "x.tif": "45d87ebfe3a9634592ec6bc023683ca9b5d6d58bbf54905edb0fb3701428d32f",
+        "y.tif": "a8094bd4cd445eb2deb33d96f28e5df38d8651578c0b196ffa76b5e044905a9c",
+        "z.tif": "dcd46b3d4cfdde07f8eaacfe1f04cbf06c3f1b53bea967bb211e1a2dfe9f1a91",
+        "meta.json": "ddf0fa42f083eee287a883ddd2308afa92b89a506b867da50e8bf4581bfedce9"
+      },
+      "dimensions": [
+        32,
+        44
+      ],
+      "valid_points": 683,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed12153659-20260729-172941-758.tifxyz/",
+      "patch": "band-seed12153659-20260729-172941-758.tifxyz",
+      "local": "e1a7e24fa341c087b106.npz",
+      "sha256": {
+        "x.tif": "910849e8f5606dbced3782f7ab69ada89da5656f498e9ff94f492578732d612c",
+        "y.tif": "33c4e39325f6bba3541ee14e62b96b9c88c269d5aa0b84e8e7ba4e527eb5762d",
+        "z.tif": "cc42f3acb4fb512aec4ab27f692ecbd1690d60fc9bcadfc1ba9ef104d99fe821",
+        "meta.json": "724c6a597b225dea3706608950568296ef9d1fa71eff5fb72202d521a6e8e01a"
+      },
+      "dimensions": [
+        31,
+        36
+      ],
+      "valid_points": 523,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed12468151-20260729-182624-345.tifxyz/",
+      "patch": "band-seed12468151-20260729-182624-345.tifxyz",
+      "local": "c08b4714f05860e71ead.npz",
+      "sha256": {
+        "x.tif": "de587af8cc3d0e72219194c3fb7e966fb0035ed86bb65b853a2e5b2948180ffc",
+        "y.tif": "2a70085939d9b64aed01972c320fbfad8eed692486cebeb0303c8de32ac62308",
+        "z.tif": "968be3a05ed914e41a27f656f11cc09209a93fd23beb79df3cc6a7c6553ff074",
+        "meta.json": "cbd6c6d1662d0ffdf7be90608405c15fa053295ae3f7887709803facf5a9eb0b"
+      },
+      "dimensions": [
+        77,
+        102
+      ],
+      "valid_points": 3688,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed1154954-20260729-175541-186.tifxyz/",
+      "patch": "band-seed1154954-20260729-175541-186.tifxyz",
+      "local": "31f904de9bdda1315b24.npz",
+      "sha256": {
+        "x.tif": "e0bcc5d44e06232ba0cbef72550cdc68d4e2c5a280a541eae5bc8176b93549df",
+        "y.tif": "9ee0ec4aab80f9279dd505a7f11d9bdc5bea2e023541d19462c2cc61af4d27e9",
+        "z.tif": "870fc0a8e5eff1d5433204a202d5db9220a5912473dc0b8a2e63288e226f0412",
+        "meta.json": "1b4a78ee7aee2b15b5382ec3e3453f07930b69700433cdba933c2edb5be0c201"
+      },
+      "dimensions": [
+        26,
+        25
+      ],
+      "valid_points": 334,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed970558-20260729-182039-628.tifxyz/",
+      "patch": "band-seed970558-20260729-182039-628.tifxyz",
+      "local": "c014c6435e4a6fe74568.npz",
+      "sha256": {
+        "x.tif": "013e6d27185c89ab5e544bc9cec99ca915c3b3026d6bf57cf6bf858b8cc734c4",
+        "y.tif": "9b9dd46588faa92c03a2facd002f98d508c6880048a9f6ac0ad5e807725cc561",
+        "z.tif": "88c5d4d5607dd7a800f99b7f84314564892b478a87e0a5c32837a639b565f304",
+        "meta.json": "5e2f9750f43dbd38c38a499e2bfa0ea0f335bd5f1862f8c6c0ccdc0582c20a3e"
+      },
+      "dimensions": [
+        26,
+        48
+      ],
+      "valid_points": 465,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed14081217-20260729-221906-357.tifxyz/",
+      "patch": "band-seed14081217-20260729-221906-357.tifxyz",
+      "local": "fbd68a56cf896f145e04.npz",
+      "sha256": {
+        "x.tif": "6866bfccc5ce06d4cc7630acad67f445388e279804e5a38ca19658d275a775bf",
+        "y.tif": "931a08952ce788eb49e0340f7ed27e817e3e4dd966dac4f49fdfa9e82f3a54c9",
+        "z.tif": "6eb4167824bfb2d4ef2636b8fd0ec1f0180cb5856fe4fdd413eaf71779a3ea25",
+        "meta.json": "e4b71f53aa5891a4b0ab4fac3507c3e79e5fc1bcabf8ebaf48bfab4946f90f31"
+      },
+      "dimensions": [
+        52,
+        59
+      ],
+      "valid_points": 1407,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed17837923-20260729-181451-719.tifxyz/",
+      "patch": "band-seed17837923-20260729-181451-719.tifxyz",
+      "local": "dc60e9fd8ae2abce4669.npz",
+      "sha256": {
+        "x.tif": "cd2ddb082dd8eba8a38cb8c83e5684b0766a74c1ae7f45130c5e411236e8bd8e",
+        "y.tif": "32cbea5d9cb05fd050f13b0fabb64ee430d7a9db271ed4f65bc9f2cbef7f5629",
+        "z.tif": "92a132894b55ea148e58ac34fd860fc1aedfe7979fb6771c22d7a3013bb2ea88",
+        "meta.json": "a8b30c96028fbf9c66a82c170482683580cf62c8c0311a47c85333df14cafdc1"
+      },
+      "dimensions": [
+        93,
+        49
+      ],
+      "valid_points": 2488,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed11205079-20260729-164209-901.tifxyz/",
+      "patch": "band-seed11205079-20260729-164209-901.tifxyz",
+      "local": "b5e107ee48b0a1cdd71a.npz",
+      "sha256": {
+        "x.tif": "cebcd610e4684900be491a10fa232cdaa2b28f5014e97e0fa7706d1fe82b48ed",
+        "y.tif": "1fa00c233a4ee723fff3f0558d90ede0eec351e142030a80e946ad578ac4228f",
+        "z.tif": "5f0d1b495d981dbea4b956e427af1fc2865ad6e6f3a2a992d4314bfd4855e398",
+        "meta.json": "09188a57429efb3c991504bf8849f61a56e9d696675b440d3733b82713d2ffe8"
+      },
+      "dimensions": [
+        62,
+        61
+      ],
+      "valid_points": 1706,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed5045721-20260729-194114-833.tifxyz/",
+      "patch": "band-seed5045721-20260729-194114-833.tifxyz",
+      "local": "b3f38597aa94e56d98a3.npz",
+      "sha256": {
+        "x.tif": "eeea217732ab67d92603c018eb687fb6089d5d37b5980a1731747515b8fb1d49",
+        "y.tif": "ea128c31d18c09907f5784e98ea3ce36d40b6b936625fdce707bf43887a59e10",
+        "z.tif": "cb9b24fb7b357a16181d89b30306f30256e58f4588185dfd60ebec2f64fa7ebc",
+        "meta.json": "62c42133c46781ff950a2dd98e287c1d9e71f0f4150de394e6041d0c495df8aa"
+      },
+      "dimensions": [
+        23,
+        28
+      ],
+      "valid_points": 333,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed7127809-20260729-183609-262.tifxyz/",
+      "patch": "band-seed7127809-20260729-183609-262.tifxyz",
+      "local": "d8cf621f314307bf75dc.npz",
+      "sha256": {
+        "x.tif": "c9b90461f8f373f319a0a3dbd7776363eafffe66685a5f532bf62290e9e16645",
+        "y.tif": "3db79642c2b77402eef315864a298cceb6f591f0cc60eec4ee3da3745b807509",
+        "z.tif": "439b6c9334e2d7846262762cbd1e7893941c93c1e5370a448a17c51518608529",
+        "meta.json": "1d95f2f948f0d80e9eaf5f1b9ab3c83f72b729f8b8df631dd4034d3ea43550c4"
+      },
+      "dimensions": [
+        48,
+        41
+      ],
+      "valid_points": 1150,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed15414904-20260729-161905-528.tifxyz/",
+      "patch": "band-seed15414904-20260729-161905-528.tifxyz",
+      "local": "96b88aa754f4af00415c.npz",
+      "sha256": {
+        "x.tif": "c2afcdbd5f5ce533a29a0b517281b8e7b17effe5dffbc66dc7b85e8347b8d764",
+        "y.tif": "581945ba0b76a2f40d07acb6e48d2c00d69e635b77d69e3bbd0dbd5f7031e061",
+        "z.tif": "37c445e7ce77d22cccdeeeef8e5dec54b1700b6853f3b6aaf75e80bd1b1032d7",
+        "meta.json": "f955f7d3601109d0238d745793534fa67af144cb2886c9a336f4bd61877cfff7"
+      },
+      "dimensions": [
+        85,
+        128
+      ],
+      "valid_points": 5125,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed3657173-20260729-162806-781.tifxyz/",
+      "patch": "band-seed3657173-20260729-162806-781.tifxyz",
+      "local": "4ebee1eea896b613f4cd.npz",
+      "sha256": {
+        "x.tif": "becd680a7940925189414ae46bc65e4e9ac71f8889da36371f6d9953e55abb16",
+        "y.tif": "c7f8a363ee74b3dc6d6e9bb14a65d4e58fbbd4b4931b9e7673ea4b2caabc3d45",
+        "z.tif": "12237223e8d22ff7a31c56399337bfddc3237b0277f1136462ffb6fa71149c3c",
+        "meta.json": "3c7406d6902bfab75d0f4f808375587b66b7bcee01c546dd0c8e9f8c8019a32d"
+      },
+      "dimensions": [
+        43,
+        59
+      ],
+      "valid_points": 1288,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed1698636-20260729-170130-701.tifxyz/",
+      "patch": "band-seed1698636-20260729-170130-701.tifxyz",
+      "local": "dafe23000c7ba01fd99d.npz",
+      "sha256": {
+        "x.tif": "ebede2facbbf78148be1bf06ea68d2c726bcde57dc3b5d51695c3d445e2cc24e",
+        "y.tif": "70db0fcc321a32cfb7decaa0c8cb54f74aa23286361870305cdb62329b151594",
+        "z.tif": "55b552d760af9d5ac3c15308a8387477e12fd2030ca170674035ed28b883ebc4",
+        "meta.json": "6c7ca30700e01820a67f3889bed982ac99191c4061e88cc5da181f3826591bdc"
+      },
+      "dimensions": [
+        39,
+        64
+      ],
+      "valid_points": 986,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed7680596-20260729-222216-764.tifxyz/",
+      "patch": "band-seed7680596-20260729-222216-764.tifxyz",
+      "local": "35553752a7502f1af4f5.npz",
+      "sha256": {
+        "x.tif": "7c8893d51ac828b4bf0580da3109a254161ec0bc795893b32aacb02d208542b1",
+        "y.tif": "1d96673192ba8fe3641a6ed79bfb2334bb8aa9d0dc677bb655d97b48cf358fab",
+        "z.tif": "9ca20cf5877e2bbc15d8a8449a1d6985d376d2268eeae42043db2969f2b46a91",
+        "meta.json": "81f580e6d634dfad2ddc337fb321bfbe3b463636fdfd7df32043f14b264783dc"
+      },
+      "dimensions": [
+        22,
+        44
+      ],
+      "valid_points": 496,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed7476648-20260729-235902-125.tifxyz/",
+      "patch": "band-seed7476648-20260729-235902-125.tifxyz",
+      "local": "b13228c042cce7f8d77e.npz",
+      "sha256": {
+        "x.tif": "3dcdded887b887e4e2a0a22eee41ab91137a7b6bdcbfcf5dd22c9e77fd71ad5d",
+        "y.tif": "c7ba59591e6c6a1ee0f813cfddade9bfc133a5b520d70dbe46766fa5d067cb03",
+        "z.tif": "c6c29ae0cc722fb946b13a46b9d71c4124132c18b6d6133481c80825df47da0a",
+        "meta.json": "72d2f0288d6b6a90f6b5823cff1d3b2c6bb93e08d55c70da20a1e5021c4dd215"
+      },
+      "dimensions": [
+        47,
+        65
+      ],
+      "valid_points": 1353,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed14009546-20260729-224332-779.tifxyz/",
+      "patch": "band-seed14009546-20260729-224332-779.tifxyz",
+      "local": "14aaaeb9ac37bf1322c5.npz",
+      "sha256": {
+        "x.tif": "57d3b59381e1b0a6144b0e1da2a89b07efd61173d8d114330917fc9847e03d0e",
+        "y.tif": "86cfa925112144a1b163dbbccf7ced7fa6359ca299be13049f005525c6b830d7",
+        "z.tif": "4ab5199170d8936b88a046b3321c814a4cea16332ab711256dec1018ff417f86",
+        "meta.json": "d4247cd0b4b611ad1a8b7910b2c5bd1811e8ca0c36af181840cb02df96482f67"
+      },
+      "dimensions": [
+        22,
+        32
+      ],
+      "valid_points": 341,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed10897277-20260729-224003-886.tifxyz/",
+      "patch": "band-seed10897277-20260729-224003-886.tifxyz",
+      "local": "b4c25f0347a0c4c5a4c7.npz",
+      "sha256": {
+        "x.tif": "83a58dd039c01972b5e513ae66bc0263af82af553366082f663afca62bcbfb23",
+        "y.tif": "2c8324affff0229a161616becbb7639c4572b78dd4ec27bb41d6c45bcf5255aa",
+        "z.tif": "e07f85f2de9e6d489b2b0e70c22a201fdd5c6cf1fd05b7991787939bf9a979df",
+        "meta.json": "8d10337702bfc3988414973fc53b3ff9be1aa5a9c78f164480a1e00c44391673"
+      },
+      "dimensions": [
+        27,
+        46
+      ],
+      "valid_points": 553,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed18713527-20260729-191338-825.tifxyz/",
+      "patch": "band-seed18713527-20260729-191338-825.tifxyz",
+      "local": "f1b5ab700234d39ed683.npz",
+      "sha256": {
+        "x.tif": "d9419a3714d1998bbb37114a6f0b79edd4ac8138e26be29a22e23adccffaf544",
+        "y.tif": "3f627a2022b56290c1ff06fff6ec54314d66b85a06c7999880ace5eb8d096ff9",
+        "z.tif": "e9c2c231955940e5db82c762abb79ea79179d030a340464c82629d035a1282c7",
+        "meta.json": "1119575f329cf9c7c81782bdaf791e28739eeb04451010e10ec4c2bcd5822e84"
+      },
+      "dimensions": [
+        73,
+        106
+      ],
+      "valid_points": 2899,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed11897653-20260729-213732-099.tifxyz/",
+      "patch": "band-seed11897653-20260729-213732-099.tifxyz",
+      "local": "121744c751f5cf0b93e0.npz",
+      "sha256": {
+        "x.tif": "5dfc27460e1b9ecb589ac6aab31a6a3e099ce2ab076124f00dcc9ab4f697ff9f",
+        "y.tif": "900b79503ea96ff83074e6f929a25d62487bbd7a299a65637947af227efb1f02",
+        "z.tif": "1c84024751e24d3d8ed297a860ad9f8a56cd2cfafba59ec2eff18bbb007217d2",
+        "meta.json": "f5cb94ed3bf685b5435b9d2252a60a6db8404a9371ffca3fb7a79b6da547207c"
+      },
+      "dimensions": [
+        58,
+        80
+      ],
+      "valid_points": 2468,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed3216587-20260729-180507-191.tifxyz/",
+      "patch": "band-seed3216587-20260729-180507-191.tifxyz",
+      "local": "1796fde07bdb44212629.npz",
+      "sha256": {
+        "x.tif": "0217a4547a6bed283c75c2f282dd0e86000e7e395d0efbf2b0f7829bec199fd4",
+        "y.tif": "5214a98325a075aca677ab9261aa9a430ead493fe6376c679d20940dba125897",
+        "z.tif": "6ace6f2d87078c45516d3ac4b484791a1f7aa692f48cf95bcb4f021ca671b2c5",
+        "meta.json": "33726ddfcc54f80071142fb1fb79e29fd4b341758e175af2927da4aca3605329"
+      },
+      "dimensions": [
+        67,
+        82
+      ],
+      "valid_points": 2518,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed3239581-20260729-171520-843.tifxyz/",
+      "patch": "band-seed3239581-20260729-171520-843.tifxyz",
+      "local": "5b9127055f758bf0dddd.npz",
+      "sha256": {
+        "x.tif": "0828cfef344ff6b561dd647c9d3f35aeccd8dcb5413673a9261b1a2edb7a4c94",
+        "y.tif": "6cdf14575d509888b5cefb08783ee708235f3a9468917646fb734fbf11035b4b",
+        "z.tif": "230f157f3cbcc2eb41c8b2c40c9644cbe101d0252307dbc8ae895374ad61e374",
+        "meta.json": "fa4ec99df948a796795830d885140e7accb9c19f852dc6b42785e9a8b8c268b3"
+      },
+      "dimensions": [
+        104,
+        124
+      ],
+      "valid_points": 5841,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed7931383-20260729-214726-032.tifxyz/",
+      "patch": "band-seed7931383-20260729-214726-032.tifxyz",
+      "local": "938a12863aa32eef39e7.npz",
+      "sha256": {
+        "x.tif": "ad3c621498214d2b34f2d3ee2b5f2e9f21c08aff8531b1e1d31a69dab93328ee",
+        "y.tif": "18504725967d0f85ab176ec02dba7c34ce741b898c32c73291a48283b33e2833",
+        "z.tif": "36bae23b8806ed6e3da2422457fa742fcccca1a98222b0ecb97d51cfb190ecb1",
+        "meta.json": "aa5fdff2ab85432c0baa98d16a0aadbd845e296834f98387f8a8e553fd0dae97"
+      },
+      "dimensions": [
+        28,
+        43
+      ],
+      "valid_points": 519,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed4079855-20260729-223141-706.tifxyz/",
+      "patch": "band-seed4079855-20260729-223141-706.tifxyz",
+      "local": "3177f5abc0601ac061fc.npz",
+      "sha256": {
+        "x.tif": "11e6a3fdb01f4ad35c7ad228ac04bd7f7349b213cfe3176125d5a4249f478023",
+        "y.tif": "aae342351a8fc98d6e142313686795b25a3cf7ad9c1a6912dff68a9c705c1c35",
+        "z.tif": "ae1db9a2ccef60c0136eff24fd2caf7e91949abdbfc1e4896c072cd322ea31ef",
+        "meta.json": "02c41e9f2c07d93465633f0fb0490591fced2f8a33a6f0c8d27a55f57424d0fd"
+      },
+      "dimensions": [
+        92,
+        142
+      ],
+      "valid_points": 4945,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed10127300-20260730-001925-504.tifxyz/",
+      "patch": "band-seed10127300-20260730-001925-504.tifxyz",
+      "local": "bf49c4f6aa20e4f9de4a.npz",
+      "sha256": {
+        "x.tif": "d284a4fc09a2a30fb92070e673579834c8fa387a4f83a5248276f91f940b894b",
+        "y.tif": "24f5e52dfd139223fa3eb7f7155530f6e70416ededb2e277e4f2d7467f0507f7",
+        "z.tif": "3d3578066075babfb4146090071c6c0de94db4092d39baf9f6f5fd81217a1967",
+        "meta.json": "ca2fb5e3ff151d6d1b2577d8e44d440f2f046a37fbe00141a56d56cbb1a2001a"
+      },
+      "dimensions": [
+        57,
+        41
+      ],
+      "valid_points": 1162,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed18060072-20260729-213949-978.tifxyz/",
+      "patch": "band-seed18060072-20260729-213949-978.tifxyz",
+      "local": "8162ae0a52accf727242.npz",
+      "sha256": {
+        "x.tif": "ef236f1c97b43361556bb76a1548fc112c1d62dd031968b713bc6818cad08e06",
+        "y.tif": "4e282c9ba89333e6af6649d7fee890fc0a16af4c979fe9a44e226e667193d981",
+        "z.tif": "f0a5a9a42b9c2bac0dda8ebcf94fcebb0d20f28f6bac6943fa98b9426b40a3c6",
+        "meta.json": "80cf5f1232e064c2cb36f2d353c87bf07f92cd2f85f9799f81b776960b0e1a5b"
+      },
+      "dimensions": [
+        27,
+        31
+      ],
+      "valid_points": 343,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed3537058-20260729-165033-828.tifxyz/",
+      "patch": "band-seed3537058-20260729-165033-828.tifxyz",
+      "local": "fb25bd06932e70908b37.npz",
+      "sha256": {
+        "x.tif": "f8b08484145842c16db087dae91053e3aa0faa2af0813ff7532f69a18850dedd",
+        "y.tif": "96d82ae8372c1afe587f427de3639abe1b6428bac38deddc81a628bf9f0e0dd9",
+        "z.tif": "5169af3c00abcb1e37559560638011378b883ef47679c757db31ea8c0aa314d7",
+        "meta.json": "edbacc8052d68bd3eb63b2c8b7d9fc88b4afc61a0fb2bbe27ed0d2d35347b010"
+      },
+      "dimensions": [
+        60,
+        58
+      ],
+      "valid_points": 1623,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed940004-20260729-175628-500.tifxyz/",
+      "patch": "band-seed940004-20260729-175628-500.tifxyz",
+      "local": "413861f845843ce742bb.npz",
+      "sha256": {
+        "x.tif": "9f606ea7ab519c24f070d74efc42d8967c51cac343593ad53f7c15b054833f42",
+        "y.tif": "731002150e8dd4c3d6ea9cd7dca8ae0c5fc38b21826ede7c2b2f9861bfa53ba7",
+        "z.tif": "333984c8179f77dfe76b1f8313adee871d85fcdb5170d99248d0f261a2b35418",
+        "meta.json": "a502c745eb1cced2f8faef6a9ed7c4cd01efa59fd3299d6f0e556163f954811f"
+      },
+      "dimensions": [
+        31,
+        26
+      ],
+      "valid_points": 360,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed2602330-20260729-223042-832.tifxyz/",
+      "patch": "band-seed2602330-20260729-223042-832.tifxyz",
+      "local": "528480203932a2e39bc6.npz",
+      "sha256": {
+        "x.tif": "cfc935cace2b042965ee0658122677996d67f6250bb3a7e4c07f6b7ab7fa9e3f",
+        "y.tif": "00d83807624c942174f9a103ca8ce715b26af5d3ad8e3ee266c7ffda647376f5",
+        "z.tif": "2e7a6cecb77b1847caef1700f1736e5ac3154e6cb864fdc51f363edee58fdb57",
+        "meta.json": "c23e28ce117de6751f73639a612a8dd5b6ac14e3e03353c240bd03c833927786"
+      },
+      "dimensions": [
+        30,
+        43
+      ],
+      "valid_points": 617,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed8874494-20260729-220342-157.tifxyz/",
+      "patch": "band-seed8874494-20260729-220342-157.tifxyz",
+      "local": "3f678563acc387bd64c7.npz",
+      "sha256": {
+        "x.tif": "a2f50d1021291fb460d10da65c1511397e6d6345a31fe03e152c34a7b1818f0f",
+        "y.tif": "7be206a5bf754d235a1df302e30d4bb3a87929f625c1ab1a3a26665fe0670862",
+        "z.tif": "9c56a0264179e90646f02331557b46208ca47d5e72adaf4bcdc4bb7da45ab082",
+        "meta.json": "b2b3941cced25a56f29ccadcfdee9f5037bdd298ae06bc430587c21f2035aac8"
+      },
+      "dimensions": [
+        120,
+        101
+      ],
+      "valid_points": 5909,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed11077609-20260729-170823-771.tifxyz/",
+      "patch": "band-seed11077609-20260729-170823-771.tifxyz",
+      "local": "4c7682c3a194a381d807.npz",
+      "sha256": {
+        "x.tif": "6e5f3f5682b9b24da626efb770ac1fab2b0f9cf2e6c8eb212927d8cbbbadfdb0",
+        "y.tif": "e30c812e4422d8d8ac113344cf9bb5dee618b41a1f9c12839853384b63c0b1e2",
+        "z.tif": "ed90ef7fa4ce1c6bb9d6f705d38a2cce7551cc571bd69416b563363ad6ba2dda",
+        "meta.json": "df8fa932086be315ca2b10dc6d8371e891428c73d5d4b7baea5f2b6bc6f12243"
+      },
+      "dimensions": [
+        104,
+        43
+      ],
+      "valid_points": 2749,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed65647-20260729-181334-524.tifxyz/",
+      "patch": "band-seed65647-20260729-181334-524.tifxyz",
+      "local": "7adb7154b2cb53f381ac.npz",
+      "sha256": {
+        "x.tif": "b7f2bdae31880b95103b5374403100e5728c853b305214c42c46fe3bd036940c",
+        "y.tif": "9b70f1c188249069aa0901164f30a72374d42fe246d4986c4b1156c22b952008",
+        "z.tif": "7785da8b10cc2746ccb2ecc24b4e740609915246e11978d3a6c19e21b6b835c0",
+        "meta.json": "b8faf8ba39dd04b788c3ec757e47748f24d50c89b54a478a6935174ae51b6c3b"
+      },
+      "dimensions": [
+        24,
+        51
+      ],
+      "valid_points": 602,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed3021339-20260729-165312-592.tifxyz/",
+      "patch": "band-seed3021339-20260729-165312-592.tifxyz",
+      "local": "650dfe94994b0a24f166.npz",
+      "sha256": {
+        "x.tif": "b90c4561bb5d89232bfd38e71fd7e9cff5a29e3ab932834ccef40c14bb70a345",
+        "y.tif": "8820c0a3336def73e8d27b22435c56de382a07d32f7e7534139ebc27ef300d11",
+        "z.tif": "31e8a29cca93b7ff99785f6d6672a2e87baf16200e6e6cd35c75bf56211db611",
+        "meta.json": "c3cd564bb4d96b7df36705a067b31d851239438bc51e85346d2de3f9d229dcd1"
+      },
+      "dimensions": [
+        27,
+        51
+      ],
+      "valid_points": 660,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed11912123-20260729-165847-887.tifxyz/",
+      "patch": "band-seed11912123-20260729-165847-887.tifxyz",
+      "local": "d78b81f309db3430fd85.npz",
+      "sha256": {
+        "x.tif": "c8e140050fa08f42ffaae69912bffa674524a91edd8bbd9dcb8b63dc14c6229f",
+        "y.tif": "02315ed3b78d1c348a5ba6edb1b64f523162c8f8a22ff9b6e8cd0f892c96f4a8",
+        "z.tif": "7ccad570ea4cdec1c381ececd643ddc32884213268ac0331bb431f1947b3f478",
+        "meta.json": "a540ae4d79938e357dfbcb08b31c5558f1f7bdfadb586fa01277dab9c8c5c744"
+      },
+      "dimensions": [
+        163,
+        77
+      ],
+      "valid_points": 5527,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed5599866-20260729-202825-639.tifxyz/",
+      "patch": "band-seed5599866-20260729-202825-639.tifxyz",
+      "local": "7894f5a722d208df3c6d.npz",
+      "sha256": {
+        "x.tif": "2667b1cf7d24154d8454f2d5ea39b9e9dd15a091c60bb0a95186bdfdc6defea1",
+        "y.tif": "a4093d7d255a0793cbc6e888cc1f258f9e84819f66dea2e1667eff2101cc1222",
+        "z.tif": "b10ed1505dbf8b9dbdf52ab251318b879c73e9a43e4c20e61bba873d53d136ad",
+        "meta.json": "bbeb57cb39459488354c9eb9ed885ef0db97e71ef146a77760dc7ce6ba839acb"
+      },
+      "dimensions": [
+        30,
+        35
+      ],
+      "valid_points": 518,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed2657388-20260729-224601-436.tifxyz/",
+      "patch": "band-seed2657388-20260729-224601-436.tifxyz",
+      "local": "d9abaf6081aca55c2132.npz",
+      "sha256": {
+        "x.tif": "407884a7d2d81b99cb29bcb6bafc907253d2eaa509f927b1017dfd14d80c7976",
+        "y.tif": "a31cf2bd38f04ea23a4196672ecdb3f37ad74c0454dde7ce62e3c9b025c928ef",
+        "z.tif": "bbc78c0b56047e0de39a0f018aede77f6d35e019c34ba74da171f497c3db76ff",
+        "meta.json": "367dab7f0591b98383c6641310d292a0df02b5e6ee0fe31b9a69d3032252cd1e"
+      },
+      "dimensions": [
+        75,
+        65
+      ],
+      "valid_points": 2258,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed10005655-20260729-195649-174.tifxyz/",
+      "patch": "band-seed10005655-20260729-195649-174.tifxyz",
+      "local": "30e694a98756fb2bd589.npz",
+      "sha256": {
+        "x.tif": "81dc6981b1e92c04aaeed9fe1b6b972353c2f9f726239df697aa2539d0004a17",
+        "y.tif": "47e3707fa080da383ed0ffb566043393e8199ae346064a365b0fb8520eae13a0",
+        "z.tif": "b518823c45e12985c33b85b676091fc34a4aa8b7a2f2d925a6dcb75679841b40",
+        "meta.json": "98bac50f351fef477e97f0f6d00e6063c80065c14cec542a50991340be633276"
+      },
+      "dimensions": [
+        20,
+        31
+      ],
+      "valid_points": 285,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed9278885-20260729-163227-407.tifxyz/",
+      "patch": "band-seed9278885-20260729-163227-407.tifxyz",
+      "local": "c66fcda00c446f596f4f.npz",
+      "sha256": {
+        "x.tif": "edf30db62ac887a6aa24a01daf53b822bc30b2f841778ac58cd66bbd3f519526",
+        "y.tif": "e3a944a07dff5cf99bbbc5276e113ffce1d471c557325e68076e9b31dd373fa9",
+        "z.tif": "34ce69ccdf7e2176413e6929d19355635de1e3ff35aed13c001b34361e15eefb",
+        "meta.json": "c7740306649bb3f027c85da16869056f9103b946e8281f3a7759e835fea539b7"
+      },
+      "dimensions": [
+        26,
+        24
+      ],
+      "valid_points": 327,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed930969-20260729-221507-280.tifxyz/",
+      "patch": "band-seed930969-20260729-221507-280.tifxyz",
+      "local": "82bdc35d3e51cd79f1e3.npz",
+      "sha256": {
+        "x.tif": "d88aa3dc906652bdad3eccd891b646de12b50d15c790e3b3f23ca32aa360d445",
+        "y.tif": "50a0a2b4e24b4f2280f47e4414f86c5f7968926d57c4ee7ccddc8cce0d670561",
+        "z.tif": "68f8ac7796e92435f8ddf519cf0a5a0644814a0a5120fb51ef8e7a5b1c061206",
+        "meta.json": "0ea7d7c97953869ea253944fcc70fdbd4ae04affdc39d44ce68c533388520daf"
+      },
+      "dimensions": [
+        32,
+        115
+      ],
+      "valid_points": 1929,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed13492323-20260729-174933-080.tifxyz/",
+      "patch": "band-seed13492323-20260729-174933-080.tifxyz",
+      "local": "f66302bd205d6fffeed3.npz",
+      "sha256": {
+        "x.tif": "302cdc9b772281aeb30630c6b6c09a604c6317fefbe42206b1b7faed84e7a8d8",
+        "y.tif": "0d81e542995bb71e0f20434b6a243f22007dc4f3c84a0d486fd5662557892f68",
+        "z.tif": "e1a90788057d494a36cef4e132dacee046d618252cdf5e725118a8b391c00b24",
+        "meta.json": "f883870514b20ac7044ebcf36b9abd5d49c7ea9dc6961ccef722820765cfeaed"
+      },
+      "dimensions": [
+        47,
+        23
+      ],
+      "valid_points": 477,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed2825603-20260729-231913-892.tifxyz/",
+      "patch": "band-seed2825603-20260729-231913-892.tifxyz",
+      "local": "8959c1d77569fb2379dc.npz",
+      "sha256": {
+        "x.tif": "203d48fc1b371aa0f3f4767d44801b077d1302a3de37595f53ccea7c3c2ce778",
+        "y.tif": "fc078bc8d5af03799c3492494785b690021474ce19cf03d555a947535863dcb0",
+        "z.tif": "7c3a8f0dbab9bbace5ce644fbba3f945a2c6a1755f3d2310e72d601e4d972c0f",
+        "meta.json": "0ab5e0ec3a397e573c7d12cd4f69d8f25b694e41d4c4bf472f957e032d6d727c"
+      },
+      "dimensions": [
+        44,
+        53
+      ],
+      "valid_points": 1077,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed2474580-20260729-181004-939.tifxyz/",
+      "patch": "band-seed2474580-20260729-181004-939.tifxyz",
+      "local": "85cc55243b0eb649ba54.npz",
+      "sha256": {
+        "x.tif": "cad7a7572c99f0824f462697f76395f07a109b7809340163200e364e00bb2ca5",
+        "y.tif": "ff9481a6e840d56d32b09329800460509af646e0ef991348ba3de02fa88d90ca",
+        "z.tif": "940d9552b248dca38f605324cabfe6bd83d01a8bece15e5cccdb5d679f1f8620",
+        "meta.json": "6146000ccca2b08c9128d69d89b4ee4b5423c9b4151cdbb9ea8d70af81c0e815"
+      },
+      "dimensions": [
+        39,
+        52
+      ],
+      "valid_points": 1111,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed6887388-20260729-184411-286.tifxyz/",
+      "patch": "band-seed6887388-20260729-184411-286.tifxyz",
+      "local": "eb6203fb00084abb40d9.npz",
+      "sha256": {
+        "x.tif": "4896556457a1245f558f3d7febc32fed20f1fcac8652ba06c01b8eab566b6738",
+        "y.tif": "313f2c464ab94794bcb6fa0f5926ddfc2d68ea16bf341cb95614962a513051fa",
+        "z.tif": "10ca0e369232d3bb6fb2e4b230f11f068178af6bd1110f8079090d98896f9ceb",
+        "meta.json": "8fd1094f1340f97a5aeca92fb353fc2a0d004605b065a5b128cb6d0737dbe496"
+      },
+      "dimensions": [
+        31,
+        33
+      ],
+      "valid_points": 504,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed9464376-20260729-170312-961.tifxyz/",
+      "patch": "band-seed9464376-20260729-170312-961.tifxyz",
+      "local": "a3374a13aab283fb6d9f.npz",
+      "sha256": {
+        "x.tif": "cd2aefaedc4eeeb51dfc7a3cd10623ee3be339376e3cd2c236047e210251b8f6",
+        "y.tif": "5244b578e05f4581b2193286600ef98df1f1e87fe61c11011eaa68ced57ecfe1",
+        "z.tif": "4e66fc22c8670b29f1ede77e7dd5a9066db6e3516e2ad4baec219ce993828f9f",
+        "meta.json": "4f508cc89131ec6e98ef8df4271a8949832db220b673258acb069514dd81c56c"
+      },
+      "dimensions": [
+        22,
+        42
+      ],
+      "valid_points": 443,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed3696920-20260729-194336-847.tifxyz/",
+      "patch": "band-seed3696920-20260729-194336-847.tifxyz",
+      "local": "dadf59b31d8b0755ed5a.npz",
+      "sha256": {
+        "x.tif": "914ae4658ac1633267067955e29032d03a31a9bb5b057d528ed251bde92192fc",
+        "y.tif": "6818816eaef8b49f112e716a7b488180e642b0783d08d812166021f87d3d877a",
+        "z.tif": "dae476094cc53cd6bac011d230f264cf7a376671adc64a2a67e4384a09e7e5ec",
+        "meta.json": "2c93c7638caea4261af3d69398858dae5e52fa838d6b1a559cc4a5afb79d9de1"
+      },
+      "dimensions": [
+        75,
+        56
+      ],
+      "valid_points": 2206,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed16997707-20260729-202631-873.tifxyz/",
+      "patch": "band-seed16997707-20260729-202631-873.tifxyz",
+      "local": "71ecb67875817275aadf.npz",
+      "sha256": {
+        "x.tif": "ba1fcf98474a93cc4fbe4c753eca08b9e5664c5b3e85409869124c5d04bdfc8b",
+        "y.tif": "fe6c7feb1ad22bbd719341437f70f3a6a5b68d2501c27c6a0a44b57ec9acc7f7",
+        "z.tif": "17e4e4083cbb323892cd711fe696ff473848eb8298d6765985087b03b8e594ba",
+        "meta.json": "03e0163baed527d97f310cd093e1fc8026acee69c14cd11b201de7505017a4b2"
+      },
+      "dimensions": [
+        36,
+        45
+      ],
+      "valid_points": 603,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed13192424-20260729-225737-291.tifxyz/",
+      "patch": "band-seed13192424-20260729-225737-291.tifxyz",
+      "local": "c8087d16737e85d70163.npz",
+      "sha256": {
+        "x.tif": "a6787938c2e2acf48e864e3dff984adb814e3811077a6b6fefc55da316e13bdb",
+        "y.tif": "24d94d38042a1db9b3b1e9ed8fd2aabcd8680dbe2b0e258e2375bd9ca18cc86c",
+        "z.tif": "45e28aa71ac94eb76960d0ec5da45a6ab2d5e7ff71b7e4ae0bb23cc80e9e5d04",
+        "meta.json": "cb9d15ad0d9d242f8747399e0c8e1998b435cbd8abba2f4e4027315913ea9292"
+      },
+      "dimensions": [
+        22,
+        44
+      ],
+      "valid_points": 483,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed3578557-20260729-201923-902.tifxyz/",
+      "patch": "band-seed3578557-20260729-201923-902.tifxyz",
+      "local": "10468959e239fa7fd3fa.npz",
+      "sha256": {
+        "x.tif": "8afbbf5288e7d43a39c64376bcb8b8f57ef4129f2b4d0ecbb224da8c33ded6fd",
+        "y.tif": "fc167994080e9f09966924fff2f689a0d63508e684fa38eaab0a26ba55a86447",
+        "z.tif": "8ddcfa6d2fb29dfa6e36897ee22d0277e0ab4689bc479b4e5134c5957cef6cef",
+        "meta.json": "270134826de6c678eae7cb189c9ab184ab20747f798af4e68cd37198a3d56fa6"
+      },
+      "dimensions": [
+        44,
+        27
+      ],
+      "valid_points": 609,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed9775144-20260729-225642-171.tifxyz/",
+      "patch": "band-seed9775144-20260729-225642-171.tifxyz",
+      "local": "cee2642f956ca551124c.npz",
+      "sha256": {
+        "x.tif": "c221833741e25d852876ef6e5219b34cdea897c895611bbef79d723d5a21b38c",
+        "y.tif": "96ea855a08946e7ecc8f13558b5b3d87db6762d6f8668f51cf26fd6c109bb529",
+        "z.tif": "7b34d78428ead6864097041d8f85a215e73d81c7c7571c66b180b84135d28f6a",
+        "meta.json": "d28ec055ed38d023519e22cdee52012cabc9aa70699a6609ef83fbdb331a7baa"
+      },
+      "dimensions": [
+        92,
+        100
+      ],
+      "valid_points": 4448,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed4929419-20260729-160240-226.tifxyz/",
+      "patch": "band-seed4929419-20260729-160240-226.tifxyz",
+      "local": "f4a613be7a3dcf67df6d.npz",
+      "sha256": {
+        "x.tif": "ccf88ec5a3898d8283bf2a8cc460b3805d220f708703f7d4ba1e0aa33a6f1310",
+        "y.tif": "6d4a398b9fd920dc6569afc81b43dbb5a04e4c295a4a408509b964ef6d37bbbc",
+        "z.tif": "4d76fe7457e2044641031f3aea7685a1dc3481056e2e9063552c708662b9b99f",
+        "meta.json": "24ee99360dc2fe2e34f8c900791ee51fa7c0df5c0f0eb35f5ea53382f31b1d8b"
+      },
+      "dimensions": [
+        21,
+        34
+      ],
+      "valid_points": 313,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed15059930-20260729-181421-519.tifxyz/",
+      "patch": "band-seed15059930-20260729-181421-519.tifxyz",
+      "local": "7503fcf757340b1b32f6.npz",
+      "sha256": {
+        "x.tif": "93552fcf9cb9dfca18a45f296ee284e3f587e78530fecb23e564e5881b55f6df",
+        "y.tif": "51822093aca6bd923d4538234fa005d73e164658dbaf7be69f033860928bf691",
+        "z.tif": "bfb2f89a7222fab5527febce2c7a3cfc0bf7e9edb160417019d783178729c3e0",
+        "meta.json": "c7235da32f83393355450ab5db81a4496b20996646b46b28f152e06a45a348bf"
+      },
+      "dimensions": [
+        28,
+        34
+      ],
+      "valid_points": 493,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed12294494-20260729-222834-242.tifxyz/",
+      "patch": "band-seed12294494-20260729-222834-242.tifxyz",
+      "local": "1109f2422e4f037994c0.npz",
+      "sha256": {
+        "x.tif": "e862a2eb361284130f50b2966de45a90a4e0ac07bf4b167c9dd8d9d6703ff1f8",
+        "y.tif": "52cadd20f713fcc81ad07ab46ab0249832b56dd6bbc7676591a4d157d0376779",
+        "z.tif": "afd6b92968a927beea475aa36921755a3e33859a715ef5c6b02dfcf835a4f18c",
+        "meta.json": "ec544291754b6920e57d3b38787a60f1799e6755738693e44dad6f82497864d9"
+      },
+      "dimensions": [
+        34,
+        67
+      ],
+      "valid_points": 1407,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed11169613-20260729-161921-109.tifxyz/",
+      "patch": "band-seed11169613-20260729-161921-109.tifxyz",
+      "local": "43268d0316caaf3a632f.npz",
+      "sha256": {
+        "x.tif": "6685666b05de0b4430c47fb8f7f0975f5da47f6c24d517c9f1d9d9e05d5d444b",
+        "y.tif": "577b04ef2fda2a62b13de723f0218c39802ddbc3f920597c689a0438b4204c0a",
+        "z.tif": "61cf56e1f9fbcd2fb03533fec7e004e7e96570f441e64a8ab3b0520d661dffc4",
+        "meta.json": "dc898030ee56ac52b4a10e73bf994acd78e401a6989c8dc54028bdb70f1ac366"
+      },
+      "dimensions": [
+        97,
+        87
+      ],
+      "valid_points": 3926,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed7958332-20260729-164524-502.tifxyz/",
+      "patch": "band-seed7958332-20260729-164524-502.tifxyz",
+      "local": "86535d585d710f2c5397.npz",
+      "sha256": {
+        "x.tif": "56aff2f6039a768df9fee251aa3db62e8e89c57e15345c9bf46a5a32fc6f2119",
+        "y.tif": "6682c919ebfda157325ac8099c2c80e5c9cba56155c179ca8d02e76f8521b385",
+        "z.tif": "faf03f11ad0fd90fd18d33a4052d8e47da5c7d66b7689a22772b0abdca7cc12d",
+        "meta.json": "2c7fa9c2b410d767c323a3e8362dc3891af32e7a21581febd7e5558d8b6c8e37"
+      },
+      "dimensions": [
+        35,
+        56
+      ],
+      "valid_points": 1058,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed11790565-20260729-171547-222.tifxyz/",
+      "patch": "band-seed11790565-20260729-171547-222.tifxyz",
+      "local": "1e7a77618943e4665620.npz",
+      "sha256": {
+        "x.tif": "88ead678dafcc7be08d3505bcb0a5d9f1ede35838e4faca4c63aeabee33f4b20",
+        "y.tif": "39b2271d5a652dd8385664415ff35ad30c5bfa11315d9edadf4e5c9de5d109a4",
+        "z.tif": "d6b65f109928e5829c18ac40a02dd0ff1e9b2c0b5bbb3f20827fee81f4e0fff0",
+        "meta.json": "b8d051bbd3a18ee5bec1e4cbfe894a3f19efe3b65ce11dec0a6e0b7339c11d1c"
+      },
+      "dimensions": [
+        23,
+        30
+      ],
+      "valid_points": 304,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed1114212-20260729-161326-225.tifxyz/",
+      "patch": "band-seed1114212-20260729-161326-225.tifxyz",
+      "local": "f6c23a084294dcfe03e7.npz",
+      "sha256": {
+        "x.tif": "47f2b8d8ca8d817bf14bf24776ac78683d03b0abaaf8e7548ee112a7eb559ac4",
+        "y.tif": "18e8300f61f63cfdd70598e0c32d9a90a5fd2b03bdcdda25a0f06c901a309300",
+        "z.tif": "8f721bfd418545f70e17bf1db01e90d4d18df96f2a7c2f7413461d324f072670",
+        "meta.json": "a99a97303246caa1494dece21dc4b8d20d8417f36bde02afcbecb1122c2e623c"
+      },
+      "dimensions": [
+        62,
+        61
+      ],
+      "valid_points": 1997,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/same_wrap000713_lasagna/",
+      "patch": "same_wrap000713_lasagna",
+      "local": "4d552e2e60561042005f.npz",
+      "sha256": {
+        "x.tif": "8e5c978d0bba6c38c7aacc6f138618332fe211db13e8b63aa25ab7c5c6403a86",
+        "y.tif": "24fb9a0bad99cddc16b73491062a84cf0e702bdc29ffbfeb6ced53b84eafa2e8",
+        "z.tif": "f0c65ce20f14b884d22819c1dbeecb20a6839c5a1a1e1ef8f0c69a7c5a7df3f1",
+        "meta.json": "9e07af374c4c027d0c2d17d973d53d261e0e91669140c2be4cd5693825126807"
+      },
+      "dimensions": [
+        167,
+        186
+      ],
+      "valid_points": 6046,
+      "scale": [
+        0.07999999821186066,
+        0.07999999821186066
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed12173888-20260729-182500-701.tifxyz/",
+      "patch": "band-seed12173888-20260729-182500-701.tifxyz",
+      "local": "8557fe6cdccd6d195baf.npz",
+      "sha256": {
+        "x.tif": "2853e8385bc3c4f914de584b08bcc1a4cdd4258806aa1ca3574efbffb25a8797",
+        "y.tif": "2b65050b09b7b4a0bfc03e0b1fcdfe2d2a4706cebf08a74d736ee75989429233",
+        "z.tif": "8905a92194bb1895c7d1d854f54c93ce48640098e1101fb5b7ac6a20e9714478",
+        "meta.json": "10fd6326ee944c105f5fdb9923075955588bf6c84c2467e5cdd66c91e5e151b5"
+      },
+      "dimensions": [
+        37,
+        56
+      ],
+      "valid_points": 1088,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed18090936-20260730-003650-399.tifxyz/",
+      "patch": "band-seed18090936-20260730-003650-399.tifxyz",
+      "local": "eb49aee2723b7f700fca.npz",
+      "sha256": {
+        "x.tif": "6a24e795863efeb1fbac73f9e61bf8ab03bd17dc2ff2a6f38dfe6c34f7fc8527",
+        "y.tif": "e4dd37ff5fa48dfd92166f42eeafb184d8216039a90f23d9d3d4d6764d8af699",
+        "z.tif": "2e8c0afe7b7108f32a7ccb31e32cffed00a225be8617eeb8c0fb894aa7755c00",
+        "meta.json": "bf5b51c2d99a1355077fc1de91bc7f5b45bd1e067579b964fc222dab553ccccb"
+      },
+      "dimensions": [
+        30,
+        44
+      ],
+      "valid_points": 470,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed16772868-20260729-182401-899.tifxyz/",
+      "patch": "band-seed16772868-20260729-182401-899.tifxyz",
+      "local": "3abdfb711796b02f28e3.npz",
+      "sha256": {
+        "x.tif": "4cedba70b550322062195c8de8eb89968542dfea06614d29f9958f055d279b66",
+        "y.tif": "21cf4cc9ee09272ff8646b6378cf0493cbaed0915a173572ddb2954457e6cf7c",
+        "z.tif": "98013f027965d7aef497453268895313adaa95e50b876dfc50c5aaf644fcad7a",
+        "meta.json": "5be05820be25921d98a6f3ca6044a1c982feae53ddb720062aacc9af9762a85e"
+      },
+      "dimensions": [
+        95,
+        126
+      ],
+      "valid_points": 5541,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed13402423-20260729-194553-464.tifxyz/",
+      "patch": "band-seed13402423-20260729-194553-464.tifxyz",
+      "local": "b8f8b2a25fad15e431d5.npz",
+      "sha256": {
+        "x.tif": "a154c4e111e70e6f9dabc3c47624e58da7aeb014715bab621785a4c2c31cedf2",
+        "y.tif": "697ca1ef399143fa06cf9484175160cbbc16cbdcd61731ea8bfa1d87d77a9d75",
+        "z.tif": "6fe5cbbed411473ca73672baeacfa524d1596334914d9cfcb6697541de72610e",
+        "meta.json": "592fde6770d8da008632242b0654a9b78d8e886585838a9dbe5d166ac1596849"
+      },
+      "dimensions": [
+        34,
+        44
+      ],
+      "valid_points": 765,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed10021421-20260730-004530-001.tifxyz/",
+      "patch": "band-seed10021421-20260730-004530-001.tifxyz",
+      "local": "538cb0726cba3060a0c2.npz",
+      "sha256": {
+        "x.tif": "2e77f4bb6b7720f5148960b9e67e766af8de03b007cc15c0df5ba6a532198396",
+        "y.tif": "3049932b462e08f70220539419d47af6ed57e08df1ad4c862c9adba66a9ae2e5",
+        "z.tif": "f911ee3b8f7b6c40c2bf02d94c0ca94544855bffb8143a1b696a400b210e7b9a",
+        "meta.json": "fb4528360d94705c54797dfc07a9d7bea044888fe988a5acdb039a3a652aa708"
+      },
+      "dimensions": [
+        27,
+        50
+      ],
+      "valid_points": 479,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed12021232-20260729-215238-632.tifxyz/",
+      "patch": "band-seed12021232-20260729-215238-632.tifxyz",
+      "local": "57aecb40106930891f42.npz",
+      "sha256": {
+        "x.tif": "d5c6724802b7b670f4e5018f1150764bfd38d1324daa6c4af080935a811696bb",
+        "y.tif": "3c370561c7a4812cddb84d479c4ab2507f070ed3d2f4aa06749b8ce17f36aaa1",
+        "z.tif": "a5eba5fabe47307a70b0d3df23124c664633345c83027348dfd54405a373f420",
+        "meta.json": "9beca2a5b73a953cb5263d872c32995a173a8fd5708361fe4e97ded83630aafe"
+      },
+      "dimensions": [
+        27,
+        32
+      ],
+      "valid_points": 441,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed7502174-20260729-200209-136.tifxyz/",
+      "patch": "band-seed7502174-20260729-200209-136.tifxyz",
+      "local": "0a12548056e815d35d91.npz",
+      "sha256": {
+        "x.tif": "9fcdf1b64e73a087c99cf7d6f388629fef492046a6e85753fe020f5ebbcc6a94",
+        "y.tif": "f2b72403bef3e6170542c7c24cd749349ef7578fe8d5a3c565df42e9f8f40186",
+        "z.tif": "8eb53067bc8e74831859d1afd51731d1f979f6415798bff991818d31aede5d4b",
+        "meta.json": "a5269360edbae10a7d3314daa7d4df8d963a2c4decaf8ab3d66f6bb568bec103"
+      },
+      "dimensions": [
+        22,
+        29
+      ],
+      "valid_points": 296,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    },
+    {
+      "source": "https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/verified_patches/band-seed12704248-20260729-172915-271.tifxyz/",
+      "patch": "band-seed12704248-20260729-172915-271.tifxyz",
+      "local": "29356e104c936e94b3b2.npz",
+      "sha256": {
+        "x.tif": "4aa7af1f8df7588c7643b1dcf53e89afa317201495408d78c3fed95ec4277734",
+        "y.tif": "6acb90ea1627293e25a55a57b95c4785f56c8309b26634aecd74695eb800bfa5",
+        "z.tif": "d4c6d11f96e5abe8bb716c910b111af7adf2dee6653b5217e4a2ad8968127b01",
+        "meta.json": "4f96054227ceee6bff8868ade52bb03fba2e1bd37df1b2d5cc1e25d87fe3e972"
+      },
+      "dimensions": [
+        29,
+        41
+      ],
+      "valid_points": 592,
+      "scale": [
+        0.05,
+        0.05
+      ]
+    }
+  ],
+  "skipped_responses": []
+}
